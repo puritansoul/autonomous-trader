@@ -1,5 +1,5 @@
 {
-  "capital": 103.92,
+  "capital": 129.94,
   "positions": {
     "SDS": {
       "shares": 19,
@@ -36,15 +36,6 @@
       "top_signal": "trend",
       "entry_mode": "defensive",
       "thesis": "score +0.840 \u00b7 led by trend \u00b7 mode defensive"
-    },
-    "SHY": {
-      "shares": 16,
-      "cost_per_share": 81.29,
-      "cost": 1300.64,
-      "entry_date": "2026-11-19",
-      "top_signal": "trend",
-      "entry_mode": "defensive",
-      "thesis": "score +0.744 \u00b7 led by trend \u00b7 mode defensive"
     },
     "TSCO": {
       "shares": 24,
@@ -90,6 +81,15 @@
       "top_signal": "momentum",
       "entry_mode": "trend_following",
       "thesis": "score +0.890 \u00b7 led by momentum \u00b7 mode trend_following"
+    },
+    "SOXS": {
+      "shares": 23,
+      "cost_per_share": 55.62,
+      "cost": 1279.26,
+      "entry_date": "2026-11-24",
+      "top_signal": "momentum",
+      "entry_mode": "trend_following",
+      "thesis": "score +0.856 \u00b7 led by momentum \u00b7 mode trend_following"
     }
   },
   "closed": [
@@ -2402,6 +2402,20 @@
       "reason": "rotation \u2192 SQQQ (score +0.20)",
       "top_signal": "trend",
       "entry_mode": "defensive"
+    },
+    {
+      "ticker": "SHY",
+      "entry_date": "2026-11-19",
+      "exit_date": "2026-11-24",
+      "entry_price": 81.29,
+      "exit_price": 81.58,
+      "shares": 16,
+      "cost": 1300.64,
+      "pnl": 4.64,
+      "pnl_pct": 0.36,
+      "reason": "rotation \u2192 SOXS (score +0.21)",
+      "top_signal": "trend",
+      "entry_mode": "defensive"
     }
   ],
   "nav_history": {
@@ -2477,7 +2491,7 @@
     "2026-11-18": 10883.38,
     "2026-11-19": 11057.23,
     "2026-11-20": 11881.63,
-    "2026-11-24": 12055.05
+    "2026-11-24": 11049.02
   },
   "signal_weights": {
     "momentum": 0.2,
@@ -19276,6 +19290,188 @@
         }
       ],
       "prev_mode": "defensive"
+    },
+    {
+      "date": "2026-11-24",
+      "thesis": "Regime: BEAR\nVIX 26.4 \u00b7 SPY trend down \u00b7 risk appetite down\nStrategy mode: trend_following \u2014 Follow SMA alignment and regime-matched assets\nBacktest (5d): trend following +5.47%  |  defensive +5.47%  |  momentum +4.84%  |  mean reversion +0.38%\nExited 1 position(s): SHY +5 (rotation \u2192 SOXS (score +0.21))\nEntered 1 position(s):\n  SOXS $55.62 \u00d7 23 shares (score +0.856, led by momentum)\nTop candidates screened: VXX +0.861, SPXS +0.859, SQQQ +0.856\nSignal weights: trend 50% \u00b7 momentum 20% \u00b7 regime_fit 15% \u00b7 volume 10% \u00b7 mean_rev 5%",
+      "buys": [
+        {
+          "ticker": "SOXS",
+          "price": 55.62,
+          "total": 0.856,
+          "scores": {
+            "momentum": 1.0,
+            "volume": 0.051,
+            "trend": 1.0,
+            "mean_rev": 0.018,
+            "regime_fit": 1.0
+          },
+          "ret20": 43.44,
+          "ret5": 3.73,
+          "shares": 23,
+          "cost": 1279.26,
+          "top_signal": "momentum"
+        }
+      ],
+      "exits": [
+        {
+          "ticker": "SHY",
+          "entry_date": "2026-11-19",
+          "exit_date": "2026-11-24",
+          "entry_price": 81.29,
+          "exit_price": 81.58,
+          "shares": 16,
+          "cost": 1300.64,
+          "pnl": 4.64,
+          "pnl_pct": 0.36,
+          "reason": "rotation \u2192 SOXS (score +0.21)",
+          "top_signal": "trend",
+          "entry_mode": "defensive"
+        }
+      ],
+      "scores_top": [
+        {
+          "ticker": "VXX",
+          "price": 23.399999618530273,
+          "total": 0.8611,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.017,
+            "trend": 1.0,
+            "mean_rev": 0.256,
+            "regime_fit": 1.0
+          },
+          "ret20": 29.14,
+          "ret5": 5.69
+        },
+        {
+          "ticker": "SPXS",
+          "price": 28.760000228881836,
+          "total": 0.8587,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.021,
+            "trend": 1.0,
+            "mean_rev": 0.214,
+            "regime_fit": 1.0
+          },
+          "ret20": 18.5,
+          "ret5": 3.53
+        },
+        {
+          "ticker": "SQQQ",
+          "price": 48.65999984741211,
+          "total": 0.8563,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.006,
+            "trend": 1.0,
+            "mean_rev": 0.139,
+            "regime_fit": 1.0
+          },
+          "ret20": 31.76,
+          "ret5": 3.64
+        },
+        {
+          "ticker": "SOXS",
+          "price": 60.959999084472656,
+          "total": 0.856,
+          "scores": {
+            "momentum": 1.0,
+            "volume": 0.051,
+            "trend": 1.0,
+            "mean_rev": 0.018,
+            "regime_fit": 1.0
+          },
+          "ret20": 43.44,
+          "ret5": 3.73
+        },
+        {
+          "ticker": "SDS",
+          "price": 60.81999969482422,
+          "total": 0.8449,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.169,
+            "trend": 1.0,
+            "mean_rev": 0.236,
+            "regime_fit": 1.0
+          },
+          "ret20": 12.96,
+          "ret5": 2.77
+        },
+        {
+          "ticker": "VIXY",
+          "price": 22.290000915527344,
+          "total": 0.8432,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.197,
+            "trend": 1.0,
+            "mean_rev": 0.257,
+            "regime_fit": 1.0
+          },
+          "ret20": 28.18,
+          "ret5": 6.09
+        },
+        {
+          "ticker": "UVXY",
+          "price": 24.579999923706055,
+          "total": 0.842,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.192,
+            "trend": 1.0,
+            "mean_rev": 0.224,
+            "regime_fit": 1.0
+          },
+          "ret20": 37.63,
+          "ret5": 8.38
+        },
+        {
+          "ticker": "DLTR",
+          "price": 154.64999389648438,
+          "total": 0.8394,
+          "scores": {
+            "momentum": 1.0,
+            "volume": 0.878,
+            "trend": 1.0,
+            "mean_rev": 0.132,
+            "regime_fit": 0.3
+          },
+          "ret20": 25.07,
+          "ret5": 10.69
+        },
+        {
+          "ticker": "PSQ",
+          "price": 28.489999771118164,
+          "total": 0.824,
+          "scores": {
+            "momentum": 0.928,
+            "volume": -0.211,
+            "trend": 1.0,
+            "mean_rev": 0.19,
+            "regime_fit": 1.0
+          },
+          "ret20": 11.64,
+          "ret5": 2.19
+        },
+        {
+          "ticker": "CAH",
+          "price": 279.6499938964844,
+          "total": 0.7739,
+          "scores": {
+            "momentum": 1.0,
+            "volume": 0.08,
+            "trend": 1.0,
+            "mean_rev": 0.418,
+            "regime_fit": 0.3
+          },
+          "ret20": 13.47,
+          "ret5": 0.14
+        }
+      ],
+      "prev_mode": "trend_following"
     }
   ],
   "inception_date": "2026-08-11",
@@ -19423,7 +19619,6 @@
       3.05
     ],
     "defensive": [
-      -0.67,
       1.02,
       -9.51,
       -6.61,
@@ -19442,159 +19637,160 @@
       17.28,
       -0.6,
       2.64,
-      0.0
+      0.0,
+      0.36
     ]
   },
   "last_backtest": [
     {
       "mode": "trend_following",
-      "avg_return": 52.58,
+      "avg_return": 5.466,
       "picks": [
         "VIXY",
-        "SQQQ",
         "UVXY",
-        "SOXS",
-        "VXX"
+        "VXX",
+        "SQQQ",
+        "SPXS"
       ],
       "raw": [
         {
           "ticker": "VIXY",
-          "return": 44.65,
-          "score": 0.8681
-        },
-        {
-          "ticker": "SQQQ",
-          "return": 35.63,
-          "score": 0.8582
+          "return": 6.09,
+          "score": 0.9329
         },
         {
           "ticker": "UVXY",
-          "return": 73.04,
-          "score": 0.8581
-        },
-        {
-          "ticker": "SOXS",
-          "return": 63.77,
-          "score": 0.857
+          "return": 8.38,
+          "score": 0.9067
         },
         {
           "ticker": "VXX",
-          "return": 45.81,
-          "score": 0.8544
+          "return": 5.69,
+          "score": 0.8913
+        },
+        {
+          "ticker": "SQQQ",
+          "return": 3.64,
+          "score": 0.8785
+        },
+        {
+          "ticker": "SPXS",
+          "return": 3.53,
+          "score": 0.8772
         }
       ]
     },
     {
       "mode": "defensive",
-      "avg_return": 52.58,
+      "avg_return": 5.466,
       "picks": [
-        "SQQQ",
         "VIXY",
-        "SOXS",
+        "UVXY",
         "VXX",
-        "UVXY"
+        "SQQQ",
+        "SPXS"
       ],
       "raw": [
         {
-          "ticker": "SQQQ",
-          "return": 35.63,
-          "score": 0.874
-        },
-        {
           "ticker": "VIXY",
-          "return": 44.65,
-          "score": 0.869
-        },
-        {
-          "ticker": "SOXS",
-          "return": 63.77,
-          "score": 0.8656
-        },
-        {
-          "ticker": "VXX",
-          "return": 45.81,
-          "score": 0.8629
+          "return": 6.09,
+          "score": 0.9086
         },
         {
           "ticker": "UVXY",
-          "return": 73.04,
-          "score": 0.8617
-        }
-      ]
-    },
-    {
-      "mode": "mean_reversion",
-      "avg_return": -0.192,
-      "picks": [
-        "CLX",
-        "CAH",
-        "TSN",
-        "VLTO",
-        "MCK"
-      ],
-      "raw": [
-        {
-          "ticker": "CLX",
-          "return": -4.32,
-          "score": 0.7016
+          "return": 8.38,
+          "score": 0.8932
         },
         {
-          "ticker": "CAH",
-          "return": -2.95,
-          "score": 0.6421
+          "ticker": "VXX",
+          "return": 5.69,
+          "score": 0.8884
         },
         {
-          "ticker": "TSN",
-          "return": 10.71,
-          "score": 0.6332
+          "ticker": "SQQQ",
+          "return": 3.64,
+          "score": 0.8876
         },
         {
-          "ticker": "VLTO",
-          "return": -1.37,
-          "score": 0.6268
-        },
-        {
-          "ticker": "MCK",
-          "return": -3.03,
-          "score": 0.6107
+          "ticker": "SPXS",
+          "return": 3.53,
+          "score": 0.8852
         }
       ]
     },
     {
       "mode": "momentum",
-      "avg_return": -0.838,
+      "avg_return": 4.84,
       "picks": [
-        "TSN",
-        "VTRS",
-        "CHD",
-        "JKHY",
-        "SPG"
+        "VIXY",
+        "UVXY",
+        "VXX",
+        "SWK",
+        "SQQQ"
       ],
       "raw": [
         {
-          "ticker": "TSN",
-          "return": 10.71,
-          "score": 0.8495
+          "ticker": "VIXY",
+          "return": 6.09,
+          "score": 0.8902
         },
         {
-          "ticker": "VTRS",
-          "return": -5.72,
-          "score": 0.7674
+          "ticker": "UVXY",
+          "return": 8.38,
+          "score": 0.827
         },
         {
-          "ticker": "CHD",
-          "return": -1.91,
-          "score": 0.7461
+          "ticker": "VXX",
+          "return": 5.69,
+          "score": 0.7856
         },
         {
-          "ticker": "JKHY",
-          "return": -3.57,
-          "score": 0.7452
+          "ticker": "SWK",
+          "return": 0.4,
+          "score": 0.7625
         },
         {
-          "ticker": "SPG",
-          "return": -3.7,
-          "score": 0.7354
+          "ticker": "SQQQ",
+          "return": 3.64,
+          "score": 0.7478
+        }
+      ]
+    },
+    {
+      "mode": "mean_reversion",
+      "avg_return": 0.378,
+      "picks": [
+        "TSCO",
+        "AIZ",
+        "CAH",
+        "CLX",
+        "COST"
+      ],
+      "raw": [
+        {
+          "ticker": "TSCO",
+          "return": 3.14,
+          "score": 0.5982
+        },
+        {
+          "ticker": "AIZ",
+          "return": 0.15,
+          "score": 0.5915
+        },
+        {
+          "ticker": "CAH",
+          "return": 0.14,
+          "score": 0.5826
+        },
+        {
+          "ticker": "CLX",
+          "return": 0.11,
+          "score": 0.5694
+        },
+        {
+          "ticker": "COST",
+          "return": -1.65,
+          "score": 0.5672
         }
       ]
     }
