@@ -1,5 +1,5 @@
 {
-  "capital": 305.95,
+  "capital": 675.47,
   "positions": {
     "CHTR": {
       "shares": 7,
@@ -46,15 +46,6 @@
       "entry_mode": "defensive",
       "thesis": "score +0.573 \u00b7 led by momentum \u00b7 mode defensive"
     },
-    "APP": {
-      "shares": 2,
-      "cost_per_share": 403.0,
-      "cost": 806.0,
-      "entry_date": "2026-12-01",
-      "top_signal": "momentum",
-      "entry_mode": "defensive",
-      "thesis": "score +0.571 \u00b7 led by momentum \u00b7 mode defensive"
-    },
     "INDA": {
       "shares": 27,
       "cost_per_share": 53.13,
@@ -82,14 +73,23 @@
       "entry_mode": "defensive",
       "thesis": "score +0.730 \u00b7 led by trend \u00b7 mode defensive"
     },
-    "VTV": {
-      "shares": 4,
-      "cost_per_share": 223.55,
-      "cost": 894.2,
-      "entry_date": "2026-12-03",
+    "FFIV": {
+      "shares": 2,
+      "cost_per_share": 390.0,
+      "cost": 780.0,
+      "entry_date": "2026-12-04",
+      "top_signal": "momentum",
+      "entry_mode": "momentum",
+      "thesis": "score +0.785 \u00b7 led by momentum \u00b7 mode momentum"
+    },
+    "IBM": {
+      "shares": 2,
+      "cost_per_share": 276.42,
+      "cost": 552.84,
+      "entry_date": "2026-12-04",
       "top_signal": "trend",
-      "entry_mode": "defensive",
-      "thesis": "score +0.728 \u00b7 led by trend \u00b7 mode defensive"
+      "entry_mode": "momentum",
+      "thesis": "score +0.774 \u00b7 led by trend \u00b7 mode momentum"
     }
   },
   "closed": [
@@ -2584,6 +2584,34 @@
       "reason": "rotation \u2192 VTV (score +0.43)",
       "top_signal": "momentum",
       "entry_mode": "defensive"
+    },
+    {
+      "ticker": "VTV",
+      "entry_date": "2026-12-03",
+      "exit_date": "2026-12-04",
+      "entry_price": 223.55,
+      "exit_price": 226.59,
+      "shares": 4,
+      "cost": 894.2,
+      "pnl": 12.16,
+      "pnl_pct": 1.36,
+      "reason": "rotation \u2192 FFIV (score +0.58)",
+      "top_signal": "trend",
+      "entry_mode": "defensive"
+    },
+    {
+      "ticker": "APP",
+      "entry_date": "2026-12-01",
+      "exit_date": "2026-12-04",
+      "entry_price": 403.0,
+      "exit_price": 398.0,
+      "shares": 2,
+      "cost": 806.0,
+      "pnl": -10.0,
+      "pnl_pct": -1.24,
+      "reason": "rotation \u2192 IBM (score +0.52)",
+      "top_signal": "momentum",
+      "entry_mode": "defensive"
     }
   ],
   "nav_history": {
@@ -2665,14 +2693,15 @@
     "2026-11-27": 10737.04,
     "2026-12-01": 10556.42,
     "2026-12-02": 10589.52,
-    "2026-12-03": 10541.06
+    "2026-12-03": 10541.06,
+    "2026-12-04": 10579.7
   },
   "signal_weights": {
-    "momentum": 0.1,
-    "volume": 0.05,
-    "trend": 0.2,
-    "mean_rev": 0.1,
-    "regime_fit": 0.55
+    "momentum": 0.5,
+    "volume": 0.25,
+    "trend": 0.15,
+    "mean_rev": 0.05,
+    "regime_fit": 0.05
   },
   "regime_history": {
     "2026-08-11": "bull",
@@ -2753,7 +2782,8 @@
     "2026-11-27": "bear",
     "2026-12-01": "neutral",
     "2026-12-02": "bull",
-    "2026-12-03": "bull"
+    "2026-12-03": "bull",
+    "2026-12-04": "neutral"
   },
   "daily_log": [
     {
@@ -20926,11 +20956,224 @@
         }
       ],
       "prev_mode": "trend_following"
+    },
+    {
+      "date": "2026-12-04",
+      "thesis": "Regime: NEUTRAL\nVIX 21.7 \u00b7 SPY trend down \u00b7 risk appetite neutral\nStrategy mode switched: defensive \u2192 momentum (Chase price strength and volume breakouts)\nBacktest (5d): momentum -2.61%  |  defensive -2.93%  |  trend following -4.66%  |  mean reversion -5.07%\nExited 2 position(s): VTV +12 (rotation \u2192 FFIV (score +0.58)), APP -10 (rotation \u2192 IBM (score +0.52))\nEntered 2 position(s):\n  FFIV $390.00 \u00d7 2 shares (score +0.785, led by momentum)\n  IBM $276.42 \u00d7 2 shares (score +0.774, led by trend)\nTop candidates screened: FFIV +0.785, IBM +0.774, BIIB +0.754\nSignal weights: momentum 50% \u00b7 volume 25% \u00b7 trend 15% \u00b7 mean_rev 5% \u00b7 regime_fit 5%",
+      "buys": [
+        {
+          "ticker": "FFIV",
+          "price": 390.0,
+          "total": 0.7846,
+          "scores": {
+            "momentum": 1.0,
+            "volume": 0.701,
+            "trend": 0.5,
+            "mean_rev": 0.388,
+            "regime_fit": 0.3
+          },
+          "ret20": 27.0,
+          "ret5": 22.62,
+          "shares": 2,
+          "cost": 780.0,
+          "top_signal": "momentum"
+        },
+        {
+          "ticker": "IBM",
+          "price": 276.42,
+          "total": 0.7736,
+          "scores": {
+            "momentum": 0.997,
+            "volume": 0.296,
+            "trend": 1.0,
+            "mean_rev": 0.72,
+            "regime_fit": 0.3
+          },
+          "ret20": 10.27,
+          "ret5": 9.08,
+          "shares": 2,
+          "cost": 552.84,
+          "top_signal": "trend"
+        }
+      ],
+      "exits": [
+        {
+          "ticker": "VTV",
+          "entry_date": "2026-12-03",
+          "exit_date": "2026-12-04",
+          "entry_price": 223.55,
+          "exit_price": 226.59,
+          "shares": 4,
+          "cost": 894.2,
+          "pnl": 12.16,
+          "pnl_pct": 1.36,
+          "reason": "rotation \u2192 FFIV (score +0.58)",
+          "top_signal": "trend",
+          "entry_mode": "defensive"
+        },
+        {
+          "ticker": "APP",
+          "entry_date": "2026-12-01",
+          "exit_date": "2026-12-04",
+          "entry_price": 403.0,
+          "exit_price": 398.0,
+          "shares": 2,
+          "cost": 806.0,
+          "pnl": -10.0,
+          "pnl_pct": -1.24,
+          "reason": "rotation \u2192 IBM (score +0.52)",
+          "top_signal": "momentum",
+          "entry_mode": "defensive"
+        }
+      ],
+      "scores_top": [
+        {
+          "ticker": "FFIV",
+          "price": 395.8999938964844,
+          "total": 0.7846,
+          "scores": {
+            "momentum": 1.0,
+            "volume": 0.701,
+            "trend": 0.5,
+            "mean_rev": 0.388,
+            "regime_fit": 0.3
+          },
+          "ret20": 27.0,
+          "ret5": 22.62
+        },
+        {
+          "ticker": "IBM",
+          "price": 270.6099853515625,
+          "total": 0.7736,
+          "scores": {
+            "momentum": 0.997,
+            "volume": 0.296,
+            "trend": 1.0,
+            "mean_rev": 0.72,
+            "regime_fit": 0.3
+          },
+          "ret20": 10.27,
+          "ret5": 9.08
+        },
+        {
+          "ticker": "BIIB",
+          "price": 301.5400085449219,
+          "total": 0.7543,
+          "scores": {
+            "momentum": 1.0,
+            "volume": 0.246,
+            "trend": 1.0,
+            "mean_rev": 0.554,
+            "regime_fit": 0.3
+          },
+          "ret20": 23.62,
+          "ret5": 14.13
+        },
+        {
+          "ticker": "NRG",
+          "price": 99.38999938964844,
+          "total": 0.7401,
+          "scores": {
+            "momentum": 1.0,
+            "volume": 0.41,
+            "trend": 0.5,
+            "mean_rev": 0.95,
+            "regime_fit": 0.3
+          },
+          "ret20": 23.39,
+          "ret5": 5.93
+        },
+        {
+          "ticker": "TKO",
+          "price": 208.3699951171875,
+          "total": 0.7334,
+          "scores": {
+            "momentum": 0.952,
+            "volume": 0.22,
+            "trend": 1.0,
+            "mean_rev": 0.752,
+            "regime_fit": 0.3
+          },
+          "ret20": 10.17,
+          "ret5": 7.57
+        },
+        {
+          "ticker": "REGN",
+          "price": 1018.8400268554688,
+          "total": 0.7043,
+          "scores": {
+            "momentum": 1.0,
+            "volume": 0.022,
+            "trend": 1.0,
+            "mean_rev": 0.675,
+            "regime_fit": 0.3
+          },
+          "ret20": 12.96,
+          "ret5": 2.69
+        },
+        {
+          "ticker": "FTNT",
+          "price": 178.25,
+          "total": 0.6982,
+          "scores": {
+            "momentum": 1.0,
+            "volume": 0.372,
+            "trend": 0.5,
+            "mean_rev": 0.305,
+            "regime_fit": 0.3
+          },
+          "ret20": 45.5,
+          "ret5": 27.8
+        },
+        {
+          "ticker": "TDY",
+          "price": 673.7999877929688,
+          "total": 0.6958,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.042,
+            "trend": 1.0,
+            "mean_rev": 0.827,
+            "regime_fit": 0.3
+          },
+          "ret20": 13.87,
+          "ret5": 4.38
+        },
+        {
+          "ticker": "TSLA",
+          "price": 410.6499938964844,
+          "total": 0.6935,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.06,
+            "trend": 1.0,
+            "mean_rev": 0.869,
+            "regime_fit": 0.3
+          },
+          "ret20": 19.48,
+          "ret5": 2.66
+        },
+        {
+          "ticker": "MPWR",
+          "price": 1339.739990234375,
+          "total": 0.686,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.107,
+            "trend": 1.0,
+            "mean_rev": 0.953,
+            "regime_fit": 0.3
+          },
+          "ret20": 18.41,
+          "ret5": 5.91
+        }
+      ],
+      "prev_mode": "defensive"
     }
   ],
   "inception_date": "2026-08-11",
   "pending_orders": [],
-  "active_mode": "defensive",
+  "active_mode": "momentum",
   "mode_history": {
     "2026-08-12": "momentum",
     "2026-08-14": "momentum",
@@ -21009,7 +21252,8 @@
     "2026-11-27": "momentum",
     "2026-12-01": "defensive",
     "2026-12-02": "trend_following",
-    "2026-12-03": "defensive"
+    "2026-12-03": "defensive",
+    "2026-12-04": "momentum"
   },
   "mode_pnl": {
     "momentum": [
@@ -21079,8 +21323,6 @@
       3.05
     ],
     "defensive": [
-      6.0,
-      5.66,
       9.96,
       9.8,
       15.36,
@@ -21098,159 +21340,161 @@
       -1.46,
       -0.8,
       -3.1,
-      3.49
+      3.49,
+      1.36,
+      -1.24
     ]
   },
   "last_backtest": [
     {
-      "mode": "defensive",
-      "avg_return": 0.766,
+      "mode": "momentum",
+      "avg_return": -2.614,
       "picks": [
-        "INDA",
-        "XBI",
-        "XLC",
-        "HYG",
-        "CBRE"
+        "CHTR",
+        "TTWO",
+        "LVS",
+        "DIS",
+        "SQQQ"
       ],
       "raw": [
         {
-          "ticker": "INDA",
-          "return": -1.38,
-          "score": 0.8109
+          "ticker": "CHTR",
+          "return": -2.33,
+          "score": 0.672
         },
         {
-          "ticker": "XBI",
-          "return": 4.89,
-          "score": 0.6541
+          "ticker": "TTWO",
+          "return": 0.94,
+          "score": 0.6664
         },
         {
-          "ticker": "XLC",
-          "return": 3.25,
-          "score": 0.6527
+          "ticker": "LVS",
+          "return": -11.64,
+          "score": 0.6627
         },
         {
-          "ticker": "HYG",
-          "return": -0.28,
-          "score": 0.4806
+          "ticker": "DIS",
+          "return": 2.19,
+          "score": 0.6504
         },
         {
-          "ticker": "CBRE",
-          "return": -2.65,
-          "score": 0.473
+          "ticker": "SQQQ",
+          "return": -2.23,
+          "score": 0.647
+        }
+      ]
+    },
+    {
+      "mode": "defensive",
+      "avg_return": -2.93,
+      "picks": [
+        "LVS",
+        "GPN",
+        "APP",
+        "CPAY",
+        "TYL"
+      ],
+      "raw": [
+        {
+          "ticker": "LVS",
+          "return": -11.64,
+          "score": 0.5496
+        },
+        {
+          "ticker": "GPN",
+          "return": -2.55,
+          "score": 0.5459
+        },
+        {
+          "ticker": "APP",
+          "return": -2.94,
+          "score": 0.5453
+        },
+        {
+          "ticker": "CPAY",
+          "return": 1.6,
+          "score": 0.5429
+        },
+        {
+          "ticker": "TYL",
+          "return": 0.88,
+          "score": 0.5429
         }
       ]
     },
     {
       "mode": "trend_following",
-      "avg_return": -0.852,
+      "avg_return": -4.658,
       "picks": [
-        "INDA",
-        "CBRE",
-        "WTW",
-        "DIS",
-        "AJG"
+        "LVS",
+        "TTWO",
+        "APP",
+        "CHTR",
+        "WYNN"
       ],
       "raw": [
         {
-          "ticker": "INDA",
-          "return": -1.38,
-          "score": 0.8497
+          "ticker": "LVS",
+          "return": -11.64,
+          "score": 0.7725
         },
         {
-          "ticker": "CBRE",
-          "return": -2.65,
-          "score": 0.7695
+          "ticker": "TTWO",
+          "return": 0.94,
+          "score": 0.7711
         },
         {
-          "ticker": "WTW",
-          "return": -1.13,
-          "score": 0.7624
+          "ticker": "APP",
+          "return": -2.94,
+          "score": 0.7617
         },
         {
-          "ticker": "DIS",
-          "return": 3.7,
-          "score": 0.758
+          "ticker": "CHTR",
+          "return": -2.33,
+          "score": 0.7617
         },
         {
-          "ticker": "AJG",
-          "return": -2.8,
-          "score": 0.757
-        }
-      ]
-    },
-    {
-      "mode": "momentum",
-      "avg_return": -1.952,
-      "picks": [
-        "INDA",
-        "CBRE",
-        "WTW",
-        "DIS",
-        "SPXS"
-      ],
-      "raw": [
-        {
-          "ticker": "INDA",
-          "return": -1.38,
-          "score": 0.7383
-        },
-        {
-          "ticker": "CBRE",
-          "return": -2.65,
-          "score": 0.7305
-        },
-        {
-          "ticker": "WTW",
-          "return": -1.13,
-          "score": 0.7276
-        },
-        {
-          "ticker": "DIS",
-          "return": 3.7,
-          "score": 0.7226
-        },
-        {
-          "ticker": "SPXS",
-          "return": -8.3,
-          "score": 0.7189
+          "ticker": "WYNN",
+          "return": -7.32,
+          "score": 0.7591
         }
       ]
     },
     {
       "mode": "mean_reversion",
-      "avg_return": -3.966,
+      "avg_return": -5.074,
       "picks": [
-        "FXI",
-        "FBTC",
-        "IBIT",
-        "ETHA",
-        "NEE"
+        "CORN",
+        "WY",
+        "DECK",
+        "GPN",
+        "LVS"
       ],
       "raw": [
         {
-          "ticker": "FXI",
-          "return": -0.29,
-          "score": 0.5058
+          "ticker": "CORN",
+          "return": -0.57,
+          "score": 0.7208
         },
         {
-          "ticker": "FBTC",
-          "return": -9.07,
-          "score": 0.3761
+          "ticker": "WY",
+          "return": -2.98,
+          "score": 0.691
         },
         {
-          "ticker": "IBIT",
-          "return": -9.13,
-          "score": 0.3741
+          "ticker": "DECK",
+          "return": -7.63,
+          "score": 0.6908
         },
         {
-          "ticker": "ETHA",
-          "return": -4.28,
-          "score": 0.3549
+          "ticker": "GPN",
+          "return": -2.55,
+          "score": 0.6858
         },
         {
-          "ticker": "NEE",
-          "return": 2.94,
-          "score": 0.3386
+          "ticker": "LVS",
+          "return": -11.64,
+          "score": 0.6853
         }
       ]
     }
