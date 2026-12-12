@@ -1,33 +1,6 @@
 {
-  "capital": 175.68,
+  "capital": 532.1,
   "positions": {
-    "CHTR": {
-      "shares": 7,
-      "cost_per_share": 147.65,
-      "cost": 1033.55,
-      "entry_date": "2026-11-27",
-      "top_signal": "momentum",
-      "entry_mode": "momentum",
-      "thesis": "score +0.676 \u00b7 led by momentum \u00b7 mode momentum"
-    },
-    "WTW": {
-      "shares": 2,
-      "cost_per_share": 347.04,
-      "cost": 694.08,
-      "entry_date": "2026-11-27",
-      "top_signal": "momentum",
-      "entry_mode": "momentum",
-      "thesis": "score +0.640 \u00b7 led by momentum \u00b7 mode momentum"
-    },
-    "OMC": {
-      "shares": 11,
-      "cost_per_share": 91.52,
-      "cost": 1006.72,
-      "entry_date": "2026-12-01",
-      "top_signal": "momentum",
-      "entry_mode": "defensive",
-      "thesis": "score +0.573 \u00b7 led by momentum \u00b7 mode defensive"
-    },
     "REGN": {
       "shares": 1,
       "cost_per_share": 1018.86,
@@ -64,15 +37,6 @@
       "entry_mode": "trend_following",
       "thesis": "score +0.829 \u00b7 led by momentum \u00b7 mode trend_following"
     },
-    "SNPS": {
-      "shares": 1,
-      "cost_per_share": 451.0,
-      "cost": 451.0,
-      "entry_date": "2026-12-10",
-      "top_signal": "mean_rev",
-      "entry_mode": "mean_reversion",
-      "thesis": "score +0.716 \u00b7 led by mean_rev \u00b7 mode mean_reversion"
-    },
     "VXX": {
       "shares": 54,
       "cost_per_share": 20.65,
@@ -90,6 +54,42 @@
       "top_signal": "momentum",
       "entry_mode": "trend_following",
       "thesis": "score +0.860 \u00b7 led by momentum \u00b7 mode trend_following"
+    },
+    "SDS": {
+      "shares": 11,
+      "cost_per_share": 63.71,
+      "cost": 700.81,
+      "entry_date": "2026-12-12",
+      "top_signal": "momentum",
+      "entry_mode": "defensive",
+      "thesis": "score +0.833 \u00b7 led by momentum \u00b7 mode defensive"
+    },
+    "SPXS": {
+      "shares": 25,
+      "cost_per_share": 30.73,
+      "cost": 768.25,
+      "entry_date": "2026-12-12",
+      "top_signal": "momentum",
+      "entry_mode": "defensive",
+      "thesis": "score +0.819 \u00b7 led by momentum \u00b7 mode defensive"
+    },
+    "VIXY": {
+      "shares": 35,
+      "cost_per_share": 22.14,
+      "cost": 774.9,
+      "entry_date": "2026-12-12",
+      "top_signal": "momentum",
+      "entry_mode": "defensive",
+      "thesis": "score +0.815 \u00b7 led by momentum \u00b7 mode defensive"
+    },
+    "UVXY": {
+      "shares": 33,
+      "cost_per_share": 23.46,
+      "cost": 774.18,
+      "entry_date": "2026-12-12",
+      "top_signal": "momentum",
+      "entry_mode": "defensive",
+      "thesis": "score +0.809 \u00b7 led by momentum \u00b7 mode defensive"
     }
   },
   "closed": [
@@ -2738,6 +2738,62 @@
       "reason": "rotation \u2192 SQQQ (score +0.99)",
       "top_signal": "momentum",
       "entry_mode": "momentum"
+    },
+    {
+      "ticker": "CHTR",
+      "entry_date": "2026-11-27",
+      "exit_date": "2026-12-12",
+      "entry_price": 147.65,
+      "exit_price": 175.77,
+      "shares": 7,
+      "cost": 1033.55,
+      "pnl": 196.84,
+      "pnl_pct": 19.05,
+      "reason": "max hold 15d",
+      "top_signal": "momentum",
+      "entry_mode": "momentum"
+    },
+    {
+      "ticker": "WTW",
+      "entry_date": "2026-11-27",
+      "exit_date": "2026-12-12",
+      "entry_price": 347.04,
+      "exit_price": 347.88,
+      "shares": 2,
+      "cost": 694.08,
+      "pnl": 1.68,
+      "pnl_pct": 0.24,
+      "reason": "max hold 15d",
+      "top_signal": "momentum",
+      "entry_mode": "momentum"
+    },
+    {
+      "ticker": "OMC",
+      "entry_date": "2026-12-01",
+      "exit_date": "2026-12-12",
+      "entry_price": 91.52,
+      "exit_price": 91.7,
+      "shares": 11,
+      "cost": 1006.72,
+      "pnl": 1.98,
+      "pnl_pct": 0.2,
+      "reason": "rotation \u2192 SDS (score +0.72)",
+      "top_signal": "momentum",
+      "entry_mode": "defensive"
+    },
+    {
+      "ticker": "SNPS",
+      "entry_date": "2026-12-10",
+      "exit_date": "2026-12-12",
+      "entry_price": 451.0,
+      "exit_price": 439.71,
+      "shares": 1,
+      "cost": 451.0,
+      "pnl": -11.29,
+      "pnl_pct": -2.5,
+      "reason": "rotation \u2192 SPXS (score +0.55)",
+      "top_signal": "mean_rev",
+      "entry_mode": "mean_reversion"
     }
   ],
   "nav_history": {
@@ -2824,14 +2880,15 @@
     "2026-12-08": 10657.68,
     "2026-12-09": 10933.11,
     "2026-12-10": 11042.2,
-    "2026-12-11": 10970.81
+    "2026-12-11": 10970.81,
+    "2026-12-12": 10850.88
   },
   "signal_weights": {
-    "momentum": 0.2,
-    "volume": 0.1,
-    "trend": 0.5,
-    "mean_rev": 0.05,
-    "regime_fit": 0.15
+    "momentum": 0.1,
+    "volume": 0.05,
+    "trend": 0.2,
+    "mean_rev": 0.1,
+    "regime_fit": 0.55
   },
   "regime_history": {
     "2026-08-11": "bull",
@@ -2917,7 +2974,8 @@
     "2026-12-08": "bear",
     "2026-12-09": "neutral",
     "2026-12-10": "neutral",
-    "2026-12-11": "bear"
+    "2026-12-11": "bear",
+    "2026-12-12": "bear"
   },
   "daily_log": [
     {
@@ -22186,11 +22244,286 @@
         }
       ],
       "prev_mode": "mean_reversion"
+    },
+    {
+      "date": "2026-12-12",
+      "thesis": "Regime: BEAR\nVIX 23.2 \u00b7 SPY trend down \u00b7 risk appetite down\nStrategy mode switched: trend_following \u2192 defensive (Prioritize regime-fit safe-haven assets)\nBacktest (5d): defensive +0.96%  |  trend following +0.77%  |  momentum +0.54%  |  mean reversion -3.55%\nExited 4 position(s): CHTR +197 (max hold 15d), WTW +2 (max hold 15d), OMC +2 (rotation \u2192 SDS (score +0.72)), SNPS -11 (rotation \u2192 SPXS (score +0.55))\nEntered 4 position(s):\n  SDS $63.71 \u00d7 11 shares (score +0.833, led by momentum)\n  SPXS $30.73 \u00d7 25 shares (score +0.819, led by momentum)\n  VIXY $22.14 \u00d7 35 shares (score +0.815, led by momentum)\n  UVXY $23.46 \u00d7 33 shares (score +0.809, led by momentum)\nTop candidates screened: SDS +0.833, SQQQ +0.827, VXX +0.819\nSignal weights: regime_fit 55% \u00b7 trend 20% \u00b7 momentum 10% \u00b7 mean_rev 10% \u00b7 volume 5%",
+      "buys": [
+        {
+          "ticker": "SDS",
+          "price": 63.71,
+          "total": 0.833,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.007,
+            "trend": 1.0,
+            "mean_rev": -0.167,
+            "regime_fit": 1.0
+          },
+          "ret20": 14.25,
+          "ret5": 6.52,
+          "shares": 11,
+          "cost": 700.81,
+          "top_signal": "momentum"
+        },
+        {
+          "ticker": "SPXS",
+          "price": 30.73,
+          "total": 0.8187,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.243,
+            "trend": 1.0,
+            "mean_rev": -0.191,
+            "regime_fit": 1.0
+          },
+          "ret20": 20.95,
+          "ret5": 9.74,
+          "shares": 25,
+          "cost": 768.25,
+          "top_signal": "momentum"
+        },
+        {
+          "ticker": "VIXY",
+          "price": 22.14,
+          "total": 0.8154,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.146,
+            "trend": 1.0,
+            "mean_rev": -0.273,
+            "regime_fit": 1.0
+          },
+          "ret20": 21.82,
+          "ret5": 8.83,
+          "shares": 35,
+          "cost": 774.9,
+          "top_signal": "momentum"
+        },
+        {
+          "ticker": "UVXY",
+          "price": 23.46,
+          "total": 0.8086,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.161,
+            "trend": 1.0,
+            "mean_rev": -0.334,
+            "regime_fit": 1.0
+          },
+          "ret20": 28.07,
+          "ret5": 12.28,
+          "shares": 33,
+          "cost": 774.18,
+          "top_signal": "momentum"
+        }
+      ],
+      "exits": [
+        {
+          "ticker": "CHTR",
+          "entry_date": "2026-11-27",
+          "exit_date": "2026-12-12",
+          "entry_price": 147.65,
+          "exit_price": 175.77,
+          "shares": 7,
+          "cost": 1033.55,
+          "pnl": 196.84,
+          "pnl_pct": 19.05,
+          "reason": "max hold 15d",
+          "top_signal": "momentum",
+          "entry_mode": "momentum"
+        },
+        {
+          "ticker": "WTW",
+          "entry_date": "2026-11-27",
+          "exit_date": "2026-12-12",
+          "entry_price": 347.04,
+          "exit_price": 347.88,
+          "shares": 2,
+          "cost": 694.08,
+          "pnl": 1.68,
+          "pnl_pct": 0.24,
+          "reason": "max hold 15d",
+          "top_signal": "momentum",
+          "entry_mode": "momentum"
+        },
+        {
+          "ticker": "OMC",
+          "entry_date": "2026-12-01",
+          "exit_date": "2026-12-12",
+          "entry_price": 91.52,
+          "exit_price": 91.7,
+          "shares": 11,
+          "cost": 1006.72,
+          "pnl": 1.98,
+          "pnl_pct": 0.2,
+          "reason": "rotation \u2192 SDS (score +0.72)",
+          "top_signal": "momentum",
+          "entry_mode": "defensive"
+        },
+        {
+          "ticker": "SNPS",
+          "entry_date": "2026-12-10",
+          "exit_date": "2026-12-12",
+          "entry_price": 451.0,
+          "exit_price": 439.71,
+          "shares": 1,
+          "cost": 451.0,
+          "pnl": -11.29,
+          "pnl_pct": -2.5,
+          "reason": "rotation \u2192 SPXS (score +0.55)",
+          "top_signal": "mean_rev",
+          "entry_mode": "mean_reversion"
+        }
+      ],
+      "scores_top": [
+        {
+          "ticker": "SDS",
+          "price": 63.2599983215332,
+          "total": 0.833,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.007,
+            "trend": 1.0,
+            "mean_rev": -0.167,
+            "regime_fit": 1.0
+          },
+          "ret20": 14.25,
+          "ret5": 6.52
+        },
+        {
+          "ticker": "SQQQ",
+          "price": 47.459999084472656,
+          "total": 0.8271,
+          "scores": {
+            "momentum": 1.0,
+            "volume": 0.068,
+            "trend": 1.0,
+            "mean_rev": -0.263,
+            "regime_fit": 1.0
+          },
+          "ret20": 15.95,
+          "ret5": 6.08
+        },
+        {
+          "ticker": "VXX",
+          "price": 22.309999465942383,
+          "total": 0.819,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.049,
+            "trend": 1.0,
+            "mean_rev": -0.286,
+            "regime_fit": 1.0
+          },
+          "ret20": 21.85,
+          "ret5": 8.62
+        },
+        {
+          "ticker": "SPXS",
+          "price": 30.420000076293945,
+          "total": 0.8187,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.243,
+            "trend": 1.0,
+            "mean_rev": -0.191,
+            "regime_fit": 1.0
+          },
+          "ret20": 20.95,
+          "ret5": 9.74
+        },
+        {
+          "ticker": "VIXY",
+          "price": 21.329999923706055,
+          "total": 0.8154,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.146,
+            "trend": 1.0,
+            "mean_rev": -0.273,
+            "regime_fit": 1.0
+          },
+          "ret20": 21.82,
+          "ret5": 8.83
+        },
+        {
+          "ticker": "UVXY",
+          "price": 22.219999313354492,
+          "total": 0.8086,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.161,
+            "trend": 1.0,
+            "mean_rev": -0.334,
+            "regime_fit": 1.0
+          },
+          "ret20": 28.07,
+          "ret5": 12.28
+        },
+        {
+          "ticker": "SH",
+          "price": 35.189998626708984,
+          "total": 0.7912,
+          "scores": {
+            "momentum": 0.634,
+            "volume": -0.153,
+            "trend": 1.0,
+            "mean_rev": -0.145,
+            "regime_fit": 1.0
+          },
+          "ret20": 7.35,
+          "ret5": 3.29
+        },
+        {
+          "ticker": "TLT",
+          "price": 81.77999877929688,
+          "total": 0.7891,
+          "scores": {
+            "momentum": 0.264,
+            "volume": 0.045,
+            "trend": 1.0,
+            "mean_rev": 0.105,
+            "regime_fit": 1.0
+          },
+          "ret20": 2.99,
+          "ret5": 1.58
+        },
+        {
+          "ticker": "PSQ",
+          "price": 28.3799991607666,
+          "total": 0.7802,
+          "scores": {
+            "momentum": 0.55,
+            "volume": -0.078,
+            "trend": 1.0,
+            "mean_rev": -0.209,
+            "regime_fit": 1.0
+          },
+          "ret20": 6.61,
+          "ret5": 2.16
+        },
+        {
+          "ticker": "IEF",
+          "price": 91.7300033569336,
+          "total": 0.7787,
+          "scores": {
+            "momentum": 0.175,
+            "volume": -0.009,
+            "trend": 1.0,
+            "mean_rev": 0.116,
+            "regime_fit": 1.0
+          },
+          "ret20": 2.03,
+          "ret5": 0.94
+        }
+      ],
+      "prev_mode": "trend_following"
     }
   ],
   "inception_date": "2026-08-11",
   "pending_orders": [],
-  "active_mode": "trend_following",
+  "active_mode": "defensive",
   "mode_history": {
     "2026-08-12": "momentum",
     "2026-08-14": "momentum",
@@ -22274,12 +22607,11 @@
     "2026-12-08": "momentum",
     "2026-12-09": "trend_following",
     "2026-12-10": "mean_reversion",
-    "2026-12-11": "trend_following"
+    "2026-12-11": "trend_following",
+    "2026-12-12": "defensive"
   },
   "mode_pnl": {
     "momentum": [
-      8.18,
-      3.08,
       -3.47,
       -0.5,
       -23.74,
@@ -22297,7 +22629,9 @@
       1.82,
       2.92,
       6.62,
-      -1.97
+      -1.97,
+      19.05,
+      0.24
     ],
     "trend_following": [
       6.42,
@@ -22322,7 +22656,6 @@
       -0.73
     ],
     "mean_reversion": [
-      5.04,
       -2.87,
       -3.31,
       2.2,
@@ -22341,10 +22674,10 @@
       7.27,
       -1.78,
       3.05,
-      -0.73
+      -0.73,
+      -2.5
     ],
     "defensive": [
-      15.36,
       17.28,
       -0.6,
       2.64,
@@ -22363,159 +22696,160 @@
       1.36,
       -1.24,
       -0.4,
-      1.4
+      1.4,
+      0.2
     ]
   },
   "last_backtest": [
     {
+      "mode": "defensive",
+      "avg_return": 0.96,
+      "picks": [
+        "SH",
+        "XLU",
+        "SHY",
+        "BND",
+        "SDS"
+      ],
+      "raw": [
+        {
+          "ticker": "SH",
+          "return": 3.29,
+          "score": 0.7786
+        },
+        {
+          "ticker": "XLU",
+          "return": -5.85,
+          "score": 0.7771
+        },
+        {
+          "ticker": "SHY",
+          "return": 0.23,
+          "score": 0.775
+        },
+        {
+          "ticker": "BND",
+          "return": 0.61,
+          "score": 0.7741
+        },
+        {
+          "ticker": "SDS",
+          "return": 6.52,
+          "score": 0.7725
+        }
+      ]
+    },
+    {
       "mode": "trend_following",
-      "avg_return": -2.18,
+      "avg_return": 0.772,
       "picks": [
         "BIIB",
         "IBM",
-        "NOC",
-        "SN",
-        "MSI"
+        "TKO",
+        "REGN",
+        "NOC"
       ],
       "raw": [
         {
           "ticker": "BIIB",
-          "return": -2.22,
-          "score": 0.8727
+          "return": 0.1,
+          "score": 0.792
         },
         {
           "ticker": "IBM",
-          "return": 1.35,
-          "score": 0.8586
+          "return": 1.73,
+          "score": 0.7883
+        },
+        {
+          "ticker": "TKO",
+          "return": 2.97,
+          "score": 0.7698
+        },
+        {
+          "ticker": "REGN",
+          "return": 2.18,
+          "score": 0.7649
         },
         {
           "ticker": "NOC",
-          "return": -1.99,
-          "score": 0.7736
-        },
-        {
-          "ticker": "SN",
-          "return": -4.33,
-          "score": 0.7546
-        },
-        {
-          "ticker": "MSI",
-          "return": -3.71,
-          "score": 0.7535
+          "return": -3.12,
+          "score": 0.7518
         }
       ]
     },
     {
       "mode": "momentum",
-      "avg_return": -2.214,
+      "avg_return": 0.538,
       "picks": [
-        "BIIB",
-        "IBM",
         "FFIV",
-        "PANW",
-        "CIBR"
+        "IBM",
+        "BIIB",
+        "FTNT",
+        "TKO"
       ],
       "raw": [
-        {
-          "ticker": "BIIB",
-          "return": -2.22,
-          "score": 0.9427
-        },
-        {
-          "ticker": "IBM",
-          "return": 1.35,
-          "score": 0.9215
-        },
         {
           "ticker": "FFIV",
-          "return": -1.18,
-          "score": 0.8654
-        },
-        {
-          "ticker": "PANW",
-          "return": -4.93,
-          "score": 0.796
-        },
-        {
-          "ticker": "CIBR",
-          "return": -4.09,
-          "score": 0.7911
-        }
-      ]
-    },
-    {
-      "mode": "defensive",
-      "avg_return": -2.23,
-      "picks": [
-        "XLU",
-        "XLP",
-        "BIIB",
-        "IBM",
-        "PCG"
-      ],
-      "raw": [
-        {
-          "ticker": "XLU",
-          "return": -3.96,
-          "score": 0.7926
-        },
-        {
-          "ticker": "XLP",
-          "return": -1.95,
-          "score": 0.7464
-        },
-        {
-          "ticker": "BIIB",
-          "return": -2.22,
-          "score": 0.5705
+          "return": 0.77,
+          "score": 0.7959
         },
         {
           "ticker": "IBM",
-          "return": 1.35,
-          "score": 0.5492
+          "return": 1.73,
+          "score": 0.7523
         },
         {
-          "ticker": "PCG",
-          "return": -4.37,
-          "score": 0.5181
+          "ticker": "BIIB",
+          "return": 0.1,
+          "score": 0.749
+        },
+        {
+          "ticker": "FTNT",
+          "return": -2.88,
+          "score": 0.7246
+        },
+        {
+          "ticker": "TKO",
+          "return": 2.97,
+          "score": 0.7082
         }
       ]
     },
     {
       "mode": "mean_reversion",
-      "avg_return": -2.27,
+      "avg_return": -3.55,
       "picks": [
-        "BIIB",
-        "PANW",
-        "PCG",
+        "FTNT",
         "FFIV",
-        "IBM"
+        "PCG",
+        "PANW",
+        "MSI"
       ],
       "raw": [
         {
-          "ticker": "BIIB",
-          "return": -2.22,
-          "score": 0.6502
-        },
-        {
-          "ticker": "PANW",
-          "return": -4.93,
-          "score": 0.6031
-        },
-        {
-          "ticker": "PCG",
-          "return": -4.37,
-          "score": 0.5817
+          "ticker": "FTNT",
+          "return": -2.88,
+          "score": 0.5871
         },
         {
           "ticker": "FFIV",
-          "return": -1.18,
-          "score": 0.5743
+          "return": 0.77,
+          "score": 0.5869
         },
         {
-          "ticker": "IBM",
-          "return": 1.35,
-          "score": 0.5446
+          "ticker": "PCG",
+          "return": -6.73,
+          "score": 0.5135
+        },
+        {
+          "ticker": "PANW",
+          "return": -5.74,
+          "score": 0.5072
+        },
+        {
+          "ticker": "MSI",
+          "return": -3.17,
+          "score": 0.4788
         }
       ]
     }
