@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Autonomous Trader — 2026-12-22</title>
+  <title>Autonomous Trader — 2026-12-23</title>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     body { background: #0a0a0a; color: #e0e0e0;
@@ -57,11 +57,11 @@
   <div class="header">
     <div>
       <h1>&#9889; Autonomous Trader</h1>
-      <div style="font-size:12px;color:#555;margin-top:2px">Dec 22, 2026 · $10k paper portfolio</div>
+      <div style="font-size:12px;color:#555;margin-top:2px">Dec 23, 2026 · $10k paper portfolio</div>
     </div>
     <div style="display:flex;gap:8px;align-items:center">
       <span style="font-size:11px;color:#555;text-transform:uppercase;letter-spacing:.5px">Mode</span>
-      <span style="font-size:13px;font-weight:700;color:#00bcd4">Trend Following</span>
+      <span style="font-size:13px;font-weight:700;color:#ff9800">Momentum</span>
       <span class="regime-badge regime-bull" style="margin-left:8px">bull</span>
     </div>
   </div>
@@ -69,30 +69,30 @@
   <div class="stats-row">
     <div class="stat-card">
       <div class="stat-label">Portfolio</div>
-      <div class="stat-val" id="port-value">$10,857</div>
+      <div class="stat-val" id="port-value">$10,900</div>
     </div>
     <div class="stat-card">
       <div class="stat-label">Today</div>
-      <div class="stat-val" id="day-pnl" data-pnl="11.24" style="color:#00e676">+$11<br>
-        <span style="font-size:14px">+0.10%</span>
+      <div class="stat-val" id="day-pnl" data-pnl="42.84" style="color:#00e676">+$43<br>
+        <span style="font-size:14px">+0.39%</span>
       </div>
     </div>
     <div class="stat-card">
       <div class="stat-label">Since Inception</div>
       <div class="stat-val" id="since-inception" data-starting="10000.00" style="color:#00e676">
-        <span id="since-inception-pct">+8.57%</span><br>
-        <span id="since-inception-dollar" style="font-size:14px">+$857</span>
+        <span id="since-inception-pct">+9.00%</span><br>
+        <span id="since-inception-dollar" style="font-size:14px">+$900</span>
       </div>
       <div style="font-size:10px;color:#333;margin-top:5px">Aug 11, 2026</div>
     </div>
     <div class="stat-card">
       <div class="stat-label">Unrealized P&amp;L</div>
-      <div class="stat-val" id="unreal-pnl" style="color:#00e676">+$165</div>
+      <div class="stat-val" id="unreal-pnl" style="color:#00e676">+$187</div>
     </div>
     <div class="stat-card">
       <div class="stat-label">Cash</div>
-      <div class="stat-val">$345
-        <span style="font-size:14px;color:#666"> / 3%</span>
+      <div class="stat-val">$1,291
+        <span style="font-size:14px;color:#666"> / 12%</span>
       </div>
     </div>
   </div>
@@ -111,30 +111,30 @@
   <div style="margin-bottom:14px">
     <div style="font-size:10px;color:#555;text-transform:uppercase;letter-spacing:.5px;
       margin-bottom:4px">Market Conditions</div>
-    <div style="font-size:13px;color:#ccc"><span style="color:#00e676;font-weight:700">BULL</span> market · VIX <strong>17.6</strong> · SPY trend <strong>mixed</strong> · risk appetite <strong>up</strong></div>
+    <div style="font-size:13px;color:#ccc"><span style="color:#00e676;font-weight:700">BULL</span> market · VIX <strong>15.9</strong> · SPY trend <strong>mixed</strong> · risk appetite <strong>up</strong></div>
   </div>
 
   <!-- Strategy -->
   <div style="margin-bottom:14px">
     <div style="font-size:10px;color:#555;text-transform:uppercase;letter-spacing:.5px;
       margin-bottom:4px">Strategy Decision</div>
-    <div style="font-size:13px;color:#ccc;margin-bottom:10px">Switched from <span style="color:#66bb6a;font-weight:700">Defensive</span> → <span style="color:#00bcd4;font-weight:700">Trend Following</span>. Follow SMA alignment and regime-matched assets.</div>
+    <div style="font-size:13px;color:#ccc;margin-bottom:10px">Switched from <span style="color:#00bcd4;font-weight:700">Trend Following</span> → <span style="color:#ff9800;font-weight:700">Momentum</span>. Chase price strength and volume breakouts.</div>
     <div style="font-size:10px;color:#555;margin-bottom:4px">5-day paper backtest · why this mode won:</div>
-    <div style="font-size:12px"><div style="display:flex;align-items:baseline;gap:8px;padding:3px 0;border-bottom:1px solid #1a1a1a"><span style="width:130px;font-size:12px;color:#00bcd4;font-weight:700">Trend Following <span style="color:#ffd740;font-size:10px">▲ selected</span></span><span style="width:56px;font-size:13px;font-weight:700;color:#00e676">+4.90%</span><span style="font-size:11px;color:#444">CIBR, UNG, BIIB</span></div><div style="display:flex;align-items:baseline;gap:8px;padding:3px 0;border-bottom:1px solid #1a1a1a"><span style="width:130px;font-size:12px;color:#ff9800;font-weight:400">Momentum</span><span style="width:56px;font-size:13px;font-weight:700;color:#00e676">+3.22%</span><span style="font-size:11px;color:#444">CIBR, UNG, AKAM</span></div><div style="display:flex;align-items:baseline;gap:8px;padding:3px 0;border-bottom:1px solid #1a1a1a"><span style="width:130px;font-size:12px;color:#ab47bc;font-weight:400">Mean Reversion</span><span style="width:56px;font-size:13px;font-weight:700;color:#00e676">+2.43%</span><span style="font-size:11px;color:#444">GILD, ACGL, GIS</span></div><div style="display:flex;align-items:baseline;gap:8px;padding:3px 0;border-bottom:1px solid #1a1a1a"><span style="width:130px;font-size:12px;color:#66bb6a;font-weight:400">Defensive</span><span style="width:56px;font-size:13px;font-weight:700;color:#00e676">+2.25%</span><span style="font-size:11px;color:#444">CIBR, INDA, XLC</span></div></div>
+    <div style="font-size:12px"><div style="display:flex;align-items:baseline;gap:8px;padding:3px 0;border-bottom:1px solid #1a1a1a"><span style="width:130px;font-size:12px;color:#ff9800;font-weight:700">Momentum <span style="color:#ffd740;font-size:10px">▲ selected</span></span><span style="width:56px;font-size:13px;font-weight:700;color:#00e676">+11.83%</span><span style="font-size:11px;color:#444">JBL, IBM, BIIB</span></div><div style="display:flex;align-items:baseline;gap:8px;padding:3px 0;border-bottom:1px solid #1a1a1a"><span style="width:130px;font-size:12px;color:#66bb6a;font-weight:400">Defensive</span><span style="width:56px;font-size:13px;font-weight:700;color:#00e676">+5.56%</span><span style="font-size:11px;color:#444">CIBR, XBI, INDA</span></div><div style="display:flex;align-items:baseline;gap:8px;padding:3px 0;border-bottom:1px solid #1a1a1a"><span style="width:130px;font-size:12px;color:#00bcd4;font-weight:400">Trend Following</span><span style="width:56px;font-size:13px;font-weight:700;color:#00e676">+3.77%</span><span style="font-size:11px;color:#444">CIBR, IBM, XBI</span></div><div style="display:flex;align-items:baseline;gap:8px;padding:3px 0;border-bottom:1px solid #1a1a1a"><span style="width:130px;font-size:12px;color:#ab47bc;font-weight:400">Mean Reversion</span><span style="width:56px;font-size:13px;font-weight:700;color:#00e676">+1.38%</span><span style="font-size:11px;color:#444">LYB, EVRG, GIS</span></div></div>
   </div>
 
   <!-- Actions -->
   <div style="margin-bottom:14px">
     <div style="font-size:10px;color:#555;text-transform:uppercase;letter-spacing:.5px;
       margin-bottom:6px">Actions Taken</div>
-    <div style="margin-bottom:8px"><div style="font-size:11px;color:#666;text-transform:uppercase;letter-spacing:.5px;margin-bottom:4px">Exits</div><div style="padding:4px 0;border-bottom:1px solid #1a1a1a"><span style="color:#7c4dff;font-weight:700">SYK</span> sold · P&L <span style="color:#00e676;font-weight:700">+$2</span> <span style="font-size:11px;color:#555">(rotation → HPQ (score +1.30))</span></div><div style="padding:4px 0;border-bottom:1px solid #1a1a1a"><span style="color:#7c4dff;font-weight:700">IBB</span> sold · P&L <span style="color:#ff5252;font-weight:700">-$1</span> <span style="font-size:11px;color:#555">(rotation → TRGP (score +0.84))</span></div></div><div style="margin-bottom:8px"><div style="font-size:11px;color:#666;text-transform:uppercase;letter-spacing:.5px;margin-bottom:4px">Entries</div><div style="padding:4px 0;border-bottom:1px solid #1a1a1a"><span style="color:#7c4dff;font-weight:700">HPQ</span> @ <strong>$31.18</strong> × 27 shares · score <span style="color:#ffd740">+0.724</span> · led by <span style="font-size:11px;color:#aaa">momentum</span></div><div style="padding:4px 0;border-bottom:1px solid #1a1a1a"><span style="color:#7c4dff;font-weight:700">TRGP</span> @ <strong>$312.16</strong> × 2 shares · score <span style="color:#ffd740">+0.711</span> · led by <span style="font-size:11px;color:#aaa">momentum</span></div></div>
+    <div style="margin-bottom:8px"><div style="font-size:11px;color:#666;text-transform:uppercase;letter-spacing:.5px;margin-bottom:4px">Exits</div><div style="padding:4px 0;border-bottom:1px solid #1a1a1a"><span style="color:#7c4dff;font-weight:700">XLY</span> sold · P&L <span style="color:#00e676;font-weight:700">+$21</span> <span style="font-size:11px;color:#555">(rotation → COHR (score +0.37))</span></div></div>
   </div>
 
   <!-- Top candidates -->
   <div>
     <div style="font-size:10px;color:#555;text-transform:uppercase;letter-spacing:.5px;
       margin-bottom:6px">Top Candidates Screened</div>
-    <div style="display:flex;flex-wrap:wrap;gap:6px"><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">XLC</span> +0.815</span><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">CIBR</span> +0.805</span><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">HPQ</span> +0.724</span><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">MRNA</span> +0.722</span><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">TRGP</span> +0.711</span></div>
+    <div style="display:flex;flex-wrap:wrap;gap:6px"><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">CIBR</span> +0.619</span><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">COHR</span> +0.607</span><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">XLC</span> +0.602</span><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">ECHO</span> +0.598</span><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">HPQ</span> +0.593</span></div>
   </div>
 </div></div>
   </details>
@@ -145,39 +145,39 @@
       <div class="card">
         <h2>Equity Curve</h2>
         <div class="spark-wrap"><svg width="300" height="60" viewBox="0 0 300 60" style="display:block">
-          <polygon points="0,60 0.0,53.2 3.3,53.1 6.7,53.1 10.0,54.6 13.3,56.0 16.7,51.9 20.0,51.9 23.3,49.5 26.7,51.8 30.0,48.3 33.3,48.1 36.7,43.0 40.0,48.7 43.3,49.5 46.7,54.6 50.0,53.2 53.3,43.7 56.7,44.5 60.0,45.0 63.3,48.2 66.7,47.2 70.0,52.2 73.3,48.7 76.7,48.7 80.0,50.7 83.3,51.5 86.7,44.7 90.0,44.9 93.3,36.5 96.7,36.5 100.0,36.5 103.3,35.8 106.7,33.9 110.0,39.8 113.3,41.3 116.7,40.2 120.0,37.9 123.3,35.6 126.7,30.8 130.0,31.7 133.3,32.1 136.7,39.6 140.0,38.9 143.3,40.9 146.7,40.8 150.0,42.4 153.3,37.5 156.7,35.6 160.0,37.5 163.3,37.6 166.7,35.6 170.0,39.0 173.3,42.7 176.7,45.7 180.0,43.5 183.3,45.6 186.7,48.0 190.0,53.3 193.3,49.8 196.7,46.7 200.0,39.5 203.3,34.2 206.7,35.7 210.0,35.8 213.3,34.5 216.7,41.4 220.0,37.4 223.3,33.7 226.7,27.2 230.0,30.1 233.3,25.6 236.7,4.0 240.0,25.8 243.3,19.9 246.7,19.9 250.0,33.9 253.3,38.7 256.7,37.8 260.0,39.1 263.3,38.1 266.7,36.0 270.0,28.8 273.3,26.0 276.7,27.8 280.0,31.0 283.3,27.9 286.7,26.7 290.0,33.3 293.3,32.3 296.7,31.1 300.0,30.8 300,60" fill="#00e67618"/>
-          <polyline points="0.0,53.2 3.3,53.1 6.7,53.1 10.0,54.6 13.3,56.0 16.7,51.9 20.0,51.9 23.3,49.5 26.7,51.8 30.0,48.3 33.3,48.1 36.7,43.0 40.0,48.7 43.3,49.5 46.7,54.6 50.0,53.2 53.3,43.7 56.7,44.5 60.0,45.0 63.3,48.2 66.7,47.2 70.0,52.2 73.3,48.7 76.7,48.7 80.0,50.7 83.3,51.5 86.7,44.7 90.0,44.9 93.3,36.5 96.7,36.5 100.0,36.5 103.3,35.8 106.7,33.9 110.0,39.8 113.3,41.3 116.7,40.2 120.0,37.9 123.3,35.6 126.7,30.8 130.0,31.7 133.3,32.1 136.7,39.6 140.0,38.9 143.3,40.9 146.7,40.8 150.0,42.4 153.3,37.5 156.7,35.6 160.0,37.5 163.3,37.6 166.7,35.6 170.0,39.0 173.3,42.7 176.7,45.7 180.0,43.5 183.3,45.6 186.7,48.0 190.0,53.3 193.3,49.8 196.7,46.7 200.0,39.5 203.3,34.2 206.7,35.7 210.0,35.8 213.3,34.5 216.7,41.4 220.0,37.4 223.3,33.7 226.7,27.2 230.0,30.1 233.3,25.6 236.7,4.0 240.0,25.8 243.3,19.9 246.7,19.9 250.0,33.9 253.3,38.7 256.7,37.8 260.0,39.1 263.3,38.1 266.7,36.0 270.0,28.8 273.3,26.0 276.7,27.8 280.0,31.0 283.3,27.9 286.7,26.7 290.0,33.3 293.3,32.3 296.7,31.1 300.0,30.8" fill="none" stroke="#00e676" stroke-width="2"/>
+          <polygon points="0,60 0.0,53.2 3.3,53.1 6.6,53.1 9.9,54.6 13.2,56.0 16.5,51.9 19.8,51.9 23.1,49.5 26.4,51.8 29.7,48.3 33.0,48.1 36.3,43.0 39.6,48.7 42.9,49.5 46.2,54.6 49.5,53.2 52.7,43.7 56.0,44.5 59.3,45.0 62.6,48.2 65.9,47.2 69.2,52.2 72.5,48.7 75.8,48.7 79.1,50.7 82.4,51.5 85.7,44.7 89.0,44.9 92.3,36.5 95.6,36.5 98.9,36.5 102.2,35.8 105.5,33.9 108.8,39.8 112.1,41.3 115.4,40.2 118.7,37.9 122.0,35.6 125.3,30.8 128.6,31.7 131.9,32.1 135.2,39.6 138.5,38.9 141.8,40.9 145.1,40.8 148.4,42.4 151.6,37.5 154.9,35.6 158.2,37.5 161.5,37.6 164.8,35.6 168.1,39.0 171.4,42.7 174.7,45.7 178.0,43.5 181.3,45.6 184.6,48.0 187.9,53.3 191.2,49.8 194.5,46.7 197.8,39.5 201.1,34.2 204.4,35.7 207.7,35.8 211.0,34.5 214.3,41.4 217.6,37.4 220.9,33.7 224.2,27.2 227.5,30.1 230.8,25.6 234.1,4.0 237.4,25.8 240.7,19.9 244.0,19.9 247.3,33.9 250.5,38.7 253.8,37.8 257.1,39.1 260.4,38.1 263.7,36.0 267.0,28.8 270.3,26.0 273.6,27.8 276.9,31.0 280.2,27.9 283.5,26.7 286.8,33.3 290.1,32.3 293.4,31.1 296.7,30.8 300.0,29.7 300,60" fill="#00e67618"/>
+          <polyline points="0.0,53.2 3.3,53.1 6.6,53.1 9.9,54.6 13.2,56.0 16.5,51.9 19.8,51.9 23.1,49.5 26.4,51.8 29.7,48.3 33.0,48.1 36.3,43.0 39.6,48.7 42.9,49.5 46.2,54.6 49.5,53.2 52.7,43.7 56.0,44.5 59.3,45.0 62.6,48.2 65.9,47.2 69.2,52.2 72.5,48.7 75.8,48.7 79.1,50.7 82.4,51.5 85.7,44.7 89.0,44.9 92.3,36.5 95.6,36.5 98.9,36.5 102.2,35.8 105.5,33.9 108.8,39.8 112.1,41.3 115.4,40.2 118.7,37.9 122.0,35.6 125.3,30.8 128.6,31.7 131.9,32.1 135.2,39.6 138.5,38.9 141.8,40.9 145.1,40.8 148.4,42.4 151.6,37.5 154.9,35.6 158.2,37.5 161.5,37.6 164.8,35.6 168.1,39.0 171.4,42.7 174.7,45.7 178.0,43.5 181.3,45.6 184.6,48.0 187.9,53.3 191.2,49.8 194.5,46.7 197.8,39.5 201.1,34.2 204.4,35.7 207.7,35.8 211.0,34.5 214.3,41.4 217.6,37.4 220.9,33.7 224.2,27.2 227.5,30.1 230.8,25.6 234.1,4.0 237.4,25.8 240.7,19.9 244.0,19.9 247.3,33.9 250.5,38.7 253.8,37.8 257.1,39.1 260.4,38.1 263.7,36.0 267.0,28.8 270.3,26.0 273.6,27.8 276.9,31.0 280.2,27.9 283.5,26.7 286.8,33.3 290.1,32.3 293.4,31.1 296.7,30.8 300.0,29.7" fill="none" stroke="#00e676" stroke-width="2"/>
         </svg></div>
-        <div style="font-size:11px;color:#444">91 trading days tracked</div>
+        <div style="font-size:11px;color:#444">92 trading days tracked</div>
       </div>
       <div class="card">
         <h2>Active Mode · Signal Weights</h2>
         <div style="margin-top:8px"><div style="display:flex;align-items:center;gap:8px;margin:3px 0">
-          <span style="width:90px;font-size:11px;color:#aaa">trend</span>
+          <span style="width:90px;font-size:11px;color:#aaa">momentum</span>
           <div style="flex:1;height:8px;background:#1e1e1e;border-radius:4px">
             <div style="width:50%;height:8px;background:#7c4dff;border-radius:4px"></div>
           </div>
           <span style="width:32px;font-size:11px;color:#ccc;text-align:right">50%</span>
         </div><div style="display:flex;align-items:center;gap:8px;margin:3px 0">
-          <span style="width:90px;font-size:11px;color:#aaa">momentum</span>
+          <span style="width:90px;font-size:11px;color:#aaa">volume</span>
           <div style="flex:1;height:8px;background:#1e1e1e;border-radius:4px">
-            <div style="width:20%;height:8px;background:#7c4dff;border-radius:4px"></div>
+            <div style="width:25%;height:8px;background:#7c4dff;border-radius:4px"></div>
           </div>
-          <span style="width:32px;font-size:11px;color:#ccc;text-align:right">20%</span>
+          <span style="width:32px;font-size:11px;color:#ccc;text-align:right">25%</span>
         </div><div style="display:flex;align-items:center;gap:8px;margin:3px 0">
-          <span style="width:90px;font-size:11px;color:#aaa">regime_fit</span>
+          <span style="width:90px;font-size:11px;color:#aaa">trend</span>
           <div style="flex:1;height:8px;background:#1e1e1e;border-radius:4px">
             <div style="width:15%;height:8px;background:#7c4dff;border-radius:4px"></div>
           </div>
           <span style="width:32px;font-size:11px;color:#ccc;text-align:right">15%</span>
         </div><div style="display:flex;align-items:center;gap:8px;margin:3px 0">
-          <span style="width:90px;font-size:11px;color:#aaa">volume</span>
-          <div style="flex:1;height:8px;background:#1e1e1e;border-radius:4px">
-            <div style="width:10%;height:8px;background:#7c4dff;border-radius:4px"></div>
-          </div>
-          <span style="width:32px;font-size:11px;color:#ccc;text-align:right">10%</span>
-        </div><div style="display:flex;align-items:center;gap:8px;margin:3px 0">
           <span style="width:90px;font-size:11px;color:#aaa">mean_rev</span>
+          <div style="flex:1;height:8px;background:#1e1e1e;border-radius:4px">
+            <div style="width:5%;height:8px;background:#7c4dff;border-radius:4px"></div>
+          </div>
+          <span style="width:32px;font-size:11px;color:#ccc;text-align:right">5%</span>
+        </div><div style="display:flex;align-items:center;gap:8px;margin:3px 0">
+          <span style="width:90px;font-size:11px;color:#aaa">regime_fit</span>
           <div style="flex:1;height:8px;background:#1e1e1e;border-radius:4px">
             <div style="width:5%;height:8px;background:#7c4dff;border-radius:4px"></div>
           </div>
@@ -190,28 +190,28 @@
   <details open data-section="scorecard">
     <summary class="section-toggle"><span class="drag-handle">⠿</span><i class="toggle-arrow">▶</i> Strategy Mode Scorecard</summary>
     <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:10px 0 16px">
-      <div style="background:#111;border-radius:8px;padding:12px 14px;border:1px solid #1e1e1e">
+      <div style="background:#111;border-radius:8px;padding:12px 14px;border:2px solid #ff9800">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
             <span style="font-weight:700;color:#ff9800;font-size:13px">Momentum</span>
-            <span style="font-size:10px;color:#444;font-weight:600"></span>
+            <span style="font-size:10px;color:#00e676;font-weight:600">● ACTIVE</span>
           </div>
           <div style="font-size:11px;color:#555;margin-bottom:8px">Chase price strength and volume breakouts</div>
           <div style="font-size:11px;color:#666;margin-bottom:4px">5-day paper backtest</div>
           <div style="display:flex;gap:12px;margin-bottom:4px">
-            <span style="font-size:13px;font-weight:700;color:#00e676">+3.22%</span>
-            <span style="font-size:11px;color:#555;align-self:flex-end">CIBR, UNG, AKAM</span>
+            <span style="font-size:13px;font-weight:700;color:#00e676">+11.83%</span>
+            <span style="font-size:11px;color:#555;align-self:flex-end">JBL, IBM, BIIB</span>
           </div>
           <div style="font-size:11px;color:#444">14/20 trades</div>
-        </div><div style="background:#111;border-radius:8px;padding:12px 14px;border:2px solid #00bcd4">
+        </div><div style="background:#111;border-radius:8px;padding:12px 14px;border:1px solid #1e1e1e">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
             <span style="font-weight:700;color:#00bcd4;font-size:13px">Trend Following</span>
-            <span style="font-size:10px;color:#00e676;font-weight:600">● ACTIVE</span>
+            <span style="font-size:10px;color:#444;font-weight:600"></span>
           </div>
           <div style="font-size:11px;color:#555;margin-bottom:8px">Follow SMA alignment and regime-matched assets</div>
           <div style="font-size:11px;color:#666;margin-bottom:4px">5-day paper backtest</div>
           <div style="display:flex;gap:12px;margin-bottom:4px">
-            <span style="font-size:13px;font-weight:700;color:#00e676">+4.90%</span>
-            <span style="font-size:11px;color:#555;align-self:flex-end">CIBR, UNG, BIIB</span>
+            <span style="font-size:13px;font-weight:700;color:#00e676">+3.77%</span>
+            <span style="font-size:11px;color:#555;align-self:flex-end">CIBR, IBM, XBI</span>
           </div>
           <div style="font-size:11px;color:#444">11/20 trades</div>
         </div><div style="background:#111;border-radius:8px;padding:12px 14px;border:1px solid #1e1e1e">
@@ -222,8 +222,8 @@
           <div style="font-size:11px;color:#555;margin-bottom:8px">Buy oversold dips in trending markets</div>
           <div style="font-size:11px;color:#666;margin-bottom:4px">5-day paper backtest</div>
           <div style="display:flex;gap:12px;margin-bottom:4px">
-            <span style="font-size:13px;font-weight:700;color:#00e676">+2.43%</span>
-            <span style="font-size:11px;color:#555;align-self:flex-end">GILD, ACGL, GIS</span>
+            <span style="font-size:13px;font-weight:700;color:#00e676">+1.38%</span>
+            <span style="font-size:11px;color:#555;align-self:flex-end">LYB, EVRG, GIS</span>
           </div>
           <div style="font-size:11px;color:#444">10/20 trades</div>
         </div><div style="background:#111;border-radius:8px;padding:12px 14px;border:1px solid #1e1e1e">
@@ -234,8 +234,8 @@
           <div style="font-size:11px;color:#555;margin-bottom:8px">Prioritize regime-fit safe-haven assets</div>
           <div style="font-size:11px;color:#666;margin-bottom:4px">5-day paper backtest</div>
           <div style="display:flex;gap:12px;margin-bottom:4px">
-            <span style="font-size:13px;font-weight:700;color:#00e676">+2.25%</span>
-            <span style="font-size:11px;color:#555;align-self:flex-end">CIBR, INDA, XLC</span>
+            <span style="font-size:13px;font-weight:700;color:#00e676">+5.56%</span>
+            <span style="font-size:11px;color:#555;align-self:flex-end">CIBR, XBI, INDA</span>
           </div>
           <div style="font-size:11px;color:#444">7/20 trades</div>
         </div>
@@ -257,120 +257,109 @@
         <tbody><tr data-ticker="CIBR" data-cost="117.8400" data-shares="9">
           <td class="tk">CIBR</td>
           <td>2026-12-21</td>
-          <td>1d</td>
+          <td>2d</td>
           <td>$117.84</td>
-          <td class="live-price">$116.72</td>
+          <td class="live-price">$118.05</td>
           <td>9</td>
           <td>$1,061</td>
-          <td class="live-curval">$1,050</td>
-          <td class="live-upnl" style="color:#ff5252">-10 (-1.0%)</td>
+          <td class="live-curval">$1,062</td>
+          <td class="live-upnl" style="color:#00e676">+2 (+0.2%)</td>
           <td style="font-size:11px;color:#aaa">momentum</td>
         </tr><tr data-ticker="GNRC" data-cost="224.7300" data-shares="4">
           <td class="tk">GNRC</td>
           <td>2026-12-17</td>
-          <td>5d</td>
+          <td>6d</td>
           <td>$224.73</td>
-          <td class="live-price">$221.56</td>
+          <td class="live-price">$223.17</td>
           <td>4</td>
           <td>$899</td>
-          <td class="live-curval">$886</td>
-          <td class="live-upnl" style="color:#ff5252">-13 (-1.4%)</td>
+          <td class="live-curval">$893</td>
+          <td class="live-upnl" style="color:#ff5252">-6 (-0.7%)</td>
           <td style="font-size:11px;color:#aaa">momentum</td>
         </tr><tr data-ticker="HPQ" data-cost="31.1800" data-shares="27">
           <td class="tk">HPQ</td>
           <td>2026-12-22</td>
-          <td>0d</td>
+          <td>1d</td>
           <td>$31.18</td>
-          <td class="live-price">$31.70</td>
+          <td class="live-price">$31.90</td>
           <td>27</td>
           <td>$842</td>
-          <td class="live-curval">$856</td>
-          <td class="live-upnl" style="color:#00e676">+14 (+1.7%)</td>
+          <td class="live-curval">$861</td>
+          <td class="live-upnl" style="color:#00e676">+19 (+2.3%)</td>
           <td style="font-size:11px;color:#aaa">momentum</td>
         </tr><tr data-ticker="MRNA" data-cost="261.9750" data-shares="3">
           <td class="tk">MRNA</td>
           <td>2026-12-17</td>
-          <td>5d</td>
+          <td>6d</td>
           <td>$261.98</td>
-          <td class="live-price">$246.93</td>
+          <td class="live-price">$249.84</td>
           <td>3</td>
           <td>$786</td>
-          <td class="live-curval">$741</td>
-          <td class="live-upnl" style="color:#ff5252">-45 (-5.7%)</td>
+          <td class="live-curval">$750</td>
+          <td class="live-upnl" style="color:#ff5252">-36 (-4.6%)</td>
           <td style="font-size:11px;color:#aaa">momentum</td>
         </tr><tr data-ticker="OKTA" data-cost="209.7600" data-shares="6">
           <td class="tk">OKTA</td>
           <td>2026-12-16</td>
-          <td>6d</td>
+          <td>7d</td>
           <td>$209.76</td>
-          <td class="live-price">$225.82</td>
+          <td class="live-price">$231.12</td>
           <td>6</td>
           <td>$1,259</td>
-          <td class="live-curval">$1,355</td>
-          <td class="live-upnl" style="color:#00e676">+96 (+7.7%)</td>
+          <td class="live-curval">$1,387</td>
+          <td class="live-upnl" style="color:#00e676">+128 (+10.2%)</td>
           <td style="font-size:11px;color:#aaa">momentum</td>
         </tr><tr data-ticker="RKT" data-cost="15.2000" data-shares="100">
           <td class="tk">RKT</td>
           <td>2026-12-16</td>
-          <td>6d</td>
+          <td>7d</td>
           <td>$15.20</td>
-          <td class="live-price">$15.69</td>
+          <td class="live-price">$15.31</td>
           <td>100</td>
           <td>$1,520</td>
-          <td class="live-curval">$1,569</td>
-          <td class="live-upnl" style="color:#00e676">+49 (+3.2%)</td>
+          <td class="live-curval">$1,531</td>
+          <td class="live-upnl" style="color:#00e676">+11 (+0.7%)</td>
           <td style="font-size:11px;color:#aaa">momentum</td>
         </tr><tr data-ticker="TKO" data-cost="215.5700" data-shares="7">
           <td class="tk">TKO</td>
           <td>2026-12-15</td>
-          <td>7d</td>
+          <td>8d</td>
           <td>$215.57</td>
-          <td class="live-price">$222.90</td>
+          <td class="live-price">$223.96</td>
           <td>7</td>
           <td>$1,509</td>
-          <td class="live-curval">$1,560</td>
-          <td class="live-upnl" style="color:#00e676">+51 (+3.4%)</td>
+          <td class="live-curval">$1,568</td>
+          <td class="live-upnl" style="color:#00e676">+59 (+3.9%)</td>
           <td style="font-size:11px;color:#aaa">momentum</td>
         </tr><tr data-ticker="TRGP" data-cost="312.1600" data-shares="2">
           <td class="tk">TRGP</td>
           <td>2026-12-22</td>
-          <td>0d</td>
+          <td>1d</td>
           <td>$312.16</td>
-          <td class="live-price">$312.32</td>
+          <td class="live-price">$312.48</td>
           <td>2</td>
           <td>$624</td>
           <td class="live-curval">$625</td>
-          <td class="live-upnl" style="color:#00e676">+0 (+0.1%)</td>
+          <td class="live-upnl" style="color:#00e676">+1 (+0.1%)</td>
           <td style="font-size:11px;color:#aaa">momentum</td>
         </tr><tr data-ticker="XLC" data-cost="115.3250" data-shares="8">
           <td class="tk">XLC</td>
           <td>2026-12-21</td>
-          <td>1d</td>
+          <td>2d</td>
           <td>$115.33</td>
-          <td class="live-price">$115.93</td>
+          <td class="live-price">$116.54</td>
           <td>8</td>
           <td>$923</td>
-          <td class="live-curval">$927</td>
-          <td class="live-upnl" style="color:#00e676">+5 (+0.5%)</td>
+          <td class="live-curval">$932</td>
+          <td class="live-upnl" style="color:#00e676">+10 (+1.1%)</td>
           <td style="font-size:11px;color:#aaa">momentum</td>
-        </tr><tr data-ticker="XLY" data-cost="115.6400" data-shares="8">
-          <td class="tk">XLY</td>
-          <td>2026-12-18</td>
-          <td>4d</td>
-          <td>$115.64</td>
-          <td class="live-price">$117.89</td>
-          <td>8</td>
-          <td>$925</td>
-          <td class="live-curval">$943</td>
-          <td class="live-upnl" style="color:#00e676">+18 (+1.9%)</td>
-          <td style="font-size:11px;color:#aaa">trend</td>
         </tr></tbody>
         <tfoot>
       <tr style="border-top:1px solid #2a2a2a;font-weight:600">
         <td colspan="6" style="text-align:right;font-size:11px;color:#444;padding-right:8px">Total</td>
-        <td>$10,347</td>
-        <td id="tfoot-curval">$10,512</td>
-        <td id="tfoot-upnl" style="color:#00e676">+$165</td>
+        <td>$9,422</td>
+        <td id="tfoot-curval">$9,609</td>
+        <td id="tfoot-upnl" style="color:#00e676">+$187</td>
         <td></td>
       </tr>
     </tfoot>
@@ -387,6 +376,15 @@
           <th>Exit $</th><th>Shares</th><th>P&amp;L</th><th>Reason</th>
         </tr></thead>
         <tbody><tr>
+          <td class="tk">XLY</td>
+          <td>2026-12-18</td>
+          <td>2026-12-23</td>
+          <td>$115.64</td>
+          <td>$118.32</td>
+          <td>8</td>
+          <td style="color:#00e676">+21 (+2.3%)</td>
+          <td style="font-size:11px;color:#aaa">rotation → COHR (score +0.37)</td>
+        </tr><tr>
           <td class="tk">IBB</td>
           <td>2026-12-17</td>
           <td>2026-12-22</td>
@@ -557,15 +555,6 @@
           <td>11</td>
           <td style="color:#00e676">+2 (+0.2%)</td>
           <td style="font-size:11px;color:#aaa">rotation → SDS (score +0.72)</td>
-        </tr><tr>
-          <td class="tk">WTW</td>
-          <td>2026-11-27</td>
-          <td>2026-12-12</td>
-          <td>$347.04</td>
-          <td>$347.88</td>
-          <td>2</td>
-          <td style="color:#00e676">+2 (+0.2%)</td>
-          <td style="font-size:11px;color:#aaa">max hold 15d</td>
         </tr></tbody>
       </table>
     </div>
@@ -573,7 +562,7 @@
 
   <details open data-section="log">
     <summary class="section-toggle"><span class="drag-handle">⠿</span><i class="toggle-arrow">▶</i> Daily Thesis Log</summary>
-    <div style="margin:10px 0 16px"><details open><summary style="cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;padding:8px 4px;font-size:12px;color:#666;user-select:none"><span style="color:#7c4dff">▸</span> 2026-12-22</summary><div style="background:#0f0f0f;border:1px solid #1e1e1e;border-radius:12px;
+    <div style="margin:10px 0 16px"><details open><summary style="cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;padding:8px 4px;font-size:12px;color:#666;user-select:none"><span style="color:#7c4dff">▸</span> 2026-12-23</summary><div style="background:#0f0f0f;border:1px solid #1e1e1e;border-radius:12px;
   padding:20px;margin-bottom:4px">
   <div style="font-size:10px;color:#444;margin-bottom:14px">
     generated at market open · signals from yesterday's close
@@ -583,7 +572,42 @@
   <div style="margin-bottom:14px">
     <div style="font-size:10px;color:#555;text-transform:uppercase;letter-spacing:.5px;
       margin-bottom:4px">Market Conditions</div>
-    <div style="font-size:13px;color:#ccc"><span style="color:#00e676;font-weight:700">BULL</span> market · VIX <strong>17.6</strong> · SPY trend <strong>mixed</strong> · risk appetite <strong>up</strong></div>
+    <div style="font-size:13px;color:#ccc"><span style="color:#00e676;font-weight:700">BULL</span> market · VIX <strong>15.9</strong> · SPY trend <strong>mixed</strong> · risk appetite <strong>up</strong></div>
+  </div>
+
+  <!-- Strategy -->
+  <div style="margin-bottom:14px">
+    <div style="font-size:10px;color:#555;text-transform:uppercase;letter-spacing:.5px;
+      margin-bottom:4px">Strategy Decision</div>
+    <div style="font-size:13px;color:#ccc;margin-bottom:10px">Switched from <span style="color:#00bcd4;font-weight:700">Trend Following</span> → <span style="color:#ff9800;font-weight:700">Momentum</span>. Chase price strength and volume breakouts.</div>
+    <div style="font-size:10px;color:#555;margin-bottom:4px">5-day paper backtest · why this mode won:</div>
+    <div style="font-size:12px"><div style="display:flex;align-items:baseline;gap:8px;padding:3px 0;border-bottom:1px solid #1a1a1a"><span style="width:130px;font-size:12px;color:#ff9800;font-weight:700">Momentum <span style="color:#ffd740;font-size:10px">▲ selected</span></span><span style="width:56px;font-size:13px;font-weight:700;color:#00e676">+11.83%</span><span style="font-size:11px;color:#444">JBL, IBM, BIIB</span></div><div style="display:flex;align-items:baseline;gap:8px;padding:3px 0;border-bottom:1px solid #1a1a1a"><span style="width:130px;font-size:12px;color:#66bb6a;font-weight:400">Defensive</span><span style="width:56px;font-size:13px;font-weight:700;color:#00e676">+5.56%</span><span style="font-size:11px;color:#444">CIBR, XBI, INDA</span></div><div style="display:flex;align-items:baseline;gap:8px;padding:3px 0;border-bottom:1px solid #1a1a1a"><span style="width:130px;font-size:12px;color:#00bcd4;font-weight:400">Trend Following</span><span style="width:56px;font-size:13px;font-weight:700;color:#00e676">+3.77%</span><span style="font-size:11px;color:#444">CIBR, IBM, XBI</span></div><div style="display:flex;align-items:baseline;gap:8px;padding:3px 0;border-bottom:1px solid #1a1a1a"><span style="width:130px;font-size:12px;color:#ab47bc;font-weight:400">Mean Reversion</span><span style="width:56px;font-size:13px;font-weight:700;color:#00e676">+1.38%</span><span style="font-size:11px;color:#444">LYB, EVRG, GIS</span></div></div>
+  </div>
+
+  <!-- Actions -->
+  <div style="margin-bottom:14px">
+    <div style="font-size:10px;color:#555;text-transform:uppercase;letter-spacing:.5px;
+      margin-bottom:6px">Actions Taken</div>
+    <div style="margin-bottom:8px"><div style="font-size:11px;color:#666;text-transform:uppercase;letter-spacing:.5px;margin-bottom:4px">Exits</div><div style="padding:4px 0;border-bottom:1px solid #1a1a1a"><span style="color:#7c4dff;font-weight:700">XLY</span> sold · P&L <span style="color:#00e676;font-weight:700">+$21</span> <span style="font-size:11px;color:#555">(rotation → COHR (score +0.37))</span></div></div>
+  </div>
+
+  <!-- Top candidates -->
+  <div>
+    <div style="font-size:10px;color:#555;text-transform:uppercase;letter-spacing:.5px;
+      margin-bottom:6px">Top Candidates Screened</div>
+    <div style="display:flex;flex-wrap:wrap;gap:6px"><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">CIBR</span> +0.619</span><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">COHR</span> +0.607</span><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">XLC</span> +0.602</span><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">ECHO</span> +0.598</span><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">HPQ</span> +0.593</span></div>
+  </div>
+</div></details><details ><summary style="cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;padding:8px 4px;font-size:12px;color:#666;user-select:none"><span style="color:#7c4dff">▸</span> 2026-12-22</summary><div style="background:#0f0f0f;border:1px solid #1e1e1e;border-radius:12px;
+  padding:20px;margin-bottom:4px">
+  <div style="font-size:10px;color:#444;margin-bottom:14px">
+    generated at market open · signals from yesterday's close
+  </div>
+
+  <!-- Market -->
+  <div style="margin-bottom:14px">
+    <div style="font-size:10px;color:#555;text-transform:uppercase;letter-spacing:.5px;
+      margin-bottom:4px">Market Conditions</div>
+    <div style="font-size:13px;color:#ccc"><span style="color:#00e676;font-weight:700">BULL</span> market · VIX <strong>?</strong> · SPY trend <strong>?</strong> · risk appetite <strong>?</strong></div>
   </div>
 
   <!-- Strategy -->
@@ -592,7 +616,7 @@
       margin-bottom:4px">Strategy Decision</div>
     <div style="font-size:13px;color:#ccc;margin-bottom:10px">Switched from <span style="color:#66bb6a;font-weight:700">Defensive</span> → <span style="color:#00bcd4;font-weight:700">Trend Following</span>. Follow SMA alignment and regime-matched assets.</div>
     <div style="font-size:10px;color:#555;margin-bottom:4px">5-day paper backtest · why this mode won:</div>
-    <div style="font-size:12px"><div style="display:flex;align-items:baseline;gap:8px;padding:3px 0;border-bottom:1px solid #1a1a1a"><span style="width:130px;font-size:12px;color:#00bcd4;font-weight:700">Trend Following <span style="color:#ffd740;font-size:10px">▲ selected</span></span><span style="width:56px;font-size:13px;font-weight:700;color:#00e676">+4.90%</span><span style="font-size:11px;color:#444">CIBR, UNG, BIIB</span></div><div style="display:flex;align-items:baseline;gap:8px;padding:3px 0;border-bottom:1px solid #1a1a1a"><span style="width:130px;font-size:12px;color:#ff9800;font-weight:400">Momentum</span><span style="width:56px;font-size:13px;font-weight:700;color:#00e676">+3.22%</span><span style="font-size:11px;color:#444">CIBR, UNG, AKAM</span></div><div style="display:flex;align-items:baseline;gap:8px;padding:3px 0;border-bottom:1px solid #1a1a1a"><span style="width:130px;font-size:12px;color:#ab47bc;font-weight:400">Mean Reversion</span><span style="width:56px;font-size:13px;font-weight:700;color:#00e676">+2.43%</span><span style="font-size:11px;color:#444">GILD, ACGL, GIS</span></div><div style="display:flex;align-items:baseline;gap:8px;padding:3px 0;border-bottom:1px solid #1a1a1a"><span style="width:130px;font-size:12px;color:#66bb6a;font-weight:400">Defensive</span><span style="width:56px;font-size:13px;font-weight:700;color:#00e676">+2.25%</span><span style="font-size:11px;color:#444">CIBR, INDA, XLC</span></div></div>
+    <div style="font-size:12px"></div>
   </div>
 
   <!-- Actions -->
@@ -783,41 +807,6 @@
       margin-bottom:6px">Top Candidates Screened</div>
     <div style="display:flex;flex-wrap:wrap;gap:6px"><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">SDS</span> +0.878</span><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">SPXS</span> +0.876</span><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">SQQQ</span> +0.858</span><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">SH</span> +0.857</span><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">VIXY</span> +0.842</span></div>
   </div>
-</div></details><details ><summary style="cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;padding:8px 4px;font-size:12px;color:#666;user-select:none"><span style="color:#7c4dff">▸</span> 2026-12-15</summary><div style="background:#0f0f0f;border:1px solid #1e1e1e;border-radius:12px;
-  padding:20px;margin-bottom:4px">
-  <div style="font-size:10px;color:#444;margin-bottom:14px">
-    generated at market open · signals from yesterday's close
-  </div>
-
-  <!-- Market -->
-  <div style="margin-bottom:14px">
-    <div style="font-size:10px;color:#555;text-transform:uppercase;letter-spacing:.5px;
-      margin-bottom:4px">Market Conditions</div>
-    <div style="font-size:13px;color:#ccc"><span style="color:#ff5252;font-weight:700">BEAR</span> market · VIX <strong>?</strong> · SPY trend <strong>?</strong> · risk appetite <strong>?</strong></div>
-  </div>
-
-  <!-- Strategy -->
-  <div style="margin-bottom:14px">
-    <div style="font-size:10px;color:#555;text-transform:uppercase;letter-spacing:.5px;
-      margin-bottom:4px">Strategy Decision</div>
-    <div style="font-size:13px;color:#ccc;margin-bottom:10px">Switched from <span style="color:#66bb6a;font-weight:700">Defensive</span> → <span style="color:#00bcd4;font-weight:700">Trend Following</span>. Follow SMA alignment and regime-matched assets.</div>
-    <div style="font-size:10px;color:#555;margin-bottom:4px">5-day paper backtest · why this mode won:</div>
-    <div style="font-size:12px"></div>
-  </div>
-
-  <!-- Actions -->
-  <div style="margin-bottom:14px">
-    <div style="font-size:10px;color:#555;text-transform:uppercase;letter-spacing:.5px;
-      margin-bottom:6px">Actions Taken</div>
-    <div style="margin-bottom:8px"><div style="font-size:11px;color:#666;text-transform:uppercase;letter-spacing:.5px;margin-bottom:4px">Exits</div><div style="padding:4px 0;border-bottom:1px solid #1a1a1a"><span style="color:#7c4dff;font-weight:700">CMG</span> sold · P&L <span style="color:#00e676;font-weight:700">+$5</span> <span style="font-size:11px;color:#555">(rotation → TKO (score +0.81))</span></div></div><div style="margin-bottom:8px"><div style="font-size:11px;color:#666;text-transform:uppercase;letter-spacing:.5px;margin-bottom:4px">Entries</div><div style="padding:4px 0;border-bottom:1px solid #1a1a1a"><span style="color:#7c4dff;font-weight:700">TKO</span> @ <strong>$215.57</strong> × 7 shares · score <span style="color:#ffd740">+0.797</span> · led by <span style="font-size:11px;color:#aaa">momentum</span></div></div>
-  </div>
-
-  <!-- Top candidates -->
-  <div>
-    <div style="font-size:10px;color:#555;text-transform:uppercase;letter-spacing:.5px;
-      margin-bottom:6px">Top Candidates Screened</div>
-    <div style="display:flex;flex-wrap:wrap;gap:6px"><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">SDS</span> +0.854</span><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">SQQQ</span> +0.850</span><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">SPXS</span> +0.843</span><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">VXX</span> +0.837</span><span style="background:#1a1a1a;border-radius:4px;padding:3px 7px;font-size:11px;color:#aaa"><span style="color:#7c4dff;font-weight:700">UVXY</span> +0.835</span></div>
-  </div>
 </div></details></div>
   </details>
 
@@ -828,8 +817,8 @@
 <script>
 (function() {
   // Tickers with open positions — baked in at report generation time
-  const POSITIONS = [{"ticker": "CIBR", "cost": 117.84, "shares": 9}, {"ticker": "GNRC", "cost": 224.73, "shares": 4}, {"ticker": "HPQ", "cost": 31.18, "shares": 27}, {"ticker": "MRNA", "cost": 261.975, "shares": 3}, {"ticker": "OKTA", "cost": 209.76, "shares": 6}, {"ticker": "RKT", "cost": 15.2, "shares": 100}, {"ticker": "TKO", "cost": 215.57, "shares": 7}, {"ticker": "TRGP", "cost": 312.16, "shares": 2}, {"ticker": "XLC", "cost": 115.325, "shares": 8}, {"ticker": "XLY", "cost": 115.64, "shares": 8}];
-  const CASH = 344.67;
+  const POSITIONS = [{"ticker": "CIBR", "cost": 117.84, "shares": 9}, {"ticker": "GNRC", "cost": 224.73, "shares": 4}, {"ticker": "HPQ", "cost": 31.18, "shares": 27}, {"ticker": "MRNA", "cost": 261.975, "shares": 3}, {"ticker": "OKTA", "cost": 209.76, "shares": 6}, {"ticker": "RKT", "cost": 15.2, "shares": 100}, {"ticker": "TKO", "cost": 215.57, "shares": 7}, {"ticker": "TRGP", "cost": 312.16, "shares": 2}, {"ticker": "XLC", "cost": 115.325, "shares": 8}];
+  const CASH = 1291.23;
 
   if (!POSITIONS.length) return;
 

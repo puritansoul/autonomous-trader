@@ -1,5 +1,5 @@
 {
-  "capital": 344.67,
+  "capital": 1291.23,
   "positions": {
     "TKO": {
       "shares": 7,
@@ -45,15 +45,6 @@
       "top_signal": "momentum",
       "entry_mode": "defensive",
       "thesis": "score +0.539 \u00b7 led by momentum \u00b7 mode defensive"
-    },
-    "XLY": {
-      "shares": 8,
-      "cost_per_share": 115.64,
-      "cost": 925.12,
-      "entry_date": "2026-12-18",
-      "top_signal": "trend",
-      "entry_mode": "mean_reversion",
-      "thesis": "score +0.311 \u00b7 led by trend \u00b7 mode mean_reversion"
     },
     "XLC": {
       "shares": 8,
@@ -3032,6 +3023,20 @@
       "reason": "rotation \u2192 TRGP (score +0.84)",
       "top_signal": "trend",
       "entry_mode": "defensive"
+    },
+    {
+      "ticker": "XLY",
+      "entry_date": "2026-12-18",
+      "exit_date": "2026-12-23",
+      "entry_price": 115.64,
+      "exit_price": 118.32,
+      "shares": 8,
+      "cost": 925.12,
+      "pnl": 21.44,
+      "pnl_pct": 2.32,
+      "reason": "rotation \u2192 COHR (score +0.37)",
+      "top_signal": "trend",
+      "entry_mode": "mean_reversion"
     }
   ],
   "nav_history": {
@@ -3125,14 +3130,15 @@
     "2026-12-17": 10761.76,
     "2026-12-18": 10801.68,
     "2026-12-21": 10845.73,
-    "2026-12-22": 10856.97
+    "2026-12-22": 10856.97,
+    "2026-12-23": 10899.81
   },
   "signal_weights": {
-    "momentum": 0.2,
-    "volume": 0.1,
-    "trend": 0.5,
+    "momentum": 0.5,
+    "volume": 0.25,
+    "trend": 0.15,
     "mean_rev": 0.05,
-    "regime_fit": 0.15
+    "regime_fit": 0.05
   },
   "regime_history": {
     "2026-08-11": "bull",
@@ -3225,7 +3231,8 @@
     "2026-12-17": "neutral",
     "2026-12-18": "bull",
     "2026-12-21": "bull",
-    "2026-12-22": "bull"
+    "2026-12-22": "bull",
+    "2026-12-23": "bull"
   },
   "daily_log": [
     {
@@ -24353,11 +24360,175 @@
         }
       ],
       "prev_mode": "defensive"
+    },
+    {
+      "date": "2026-12-23",
+      "thesis": "Regime: BULL\nVIX 15.9 \u00b7 SPY trend mixed \u00b7 risk appetite up\nStrategy mode switched: trend_following \u2192 momentum (Chase price strength and volume breakouts)\nBacktest (5d): momentum +11.83%  |  defensive +5.56%  |  trend following +3.77%  |  mean reversion +1.38%\nExited 1 position(s): XLY +21 (rotation \u2192 COHR (score +0.37))\nTop candidates screened: CIBR +0.619, COHR +0.607, XLC +0.602\nSignal weights: momentum 50% \u00b7 volume 25% \u00b7 trend 15% \u00b7 mean_rev 5% \u00b7 regime_fit 5%",
+      "buys": [],
+      "exits": [
+        {
+          "ticker": "XLY",
+          "entry_date": "2026-12-18",
+          "exit_date": "2026-12-23",
+          "entry_price": 115.64,
+          "exit_price": 118.32,
+          "shares": 8,
+          "cost": 925.12,
+          "pnl": 21.44,
+          "pnl_pct": 2.32,
+          "reason": "rotation \u2192 COHR (score +0.37)",
+          "top_signal": "trend",
+          "entry_mode": "mean_reversion"
+        }
+      ],
+      "scores_top": [
+        {
+          "ticker": "CIBR",
+          "price": 118.05010223388672,
+          "total": 0.6192,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.241,
+            "trend": 1.0,
+            "mean_rev": -0.413,
+            "regime_fit": 1.0
+          },
+          "ret20": 24.49,
+          "ret5": 10.56
+        },
+        {
+          "ticker": "COHR",
+          "price": 256.4800109863281,
+          "total": 0.6066,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.239,
+            "trend": 1.0,
+            "mean_rev": 0.026,
+            "regime_fit": 0.3
+          },
+          "ret20": 18.85,
+          "ret5": 2.11
+        },
+        {
+          "ticker": "XLC",
+          "price": 116.54499816894531,
+          "total": 0.6022,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.333,
+            "trend": 1.0,
+            "mean_rev": -0.291,
+            "regime_fit": 1.0
+          },
+          "ret20": 12.86,
+          "ret5": 8.25
+        },
+        {
+          "ticker": "ECHO",
+          "price": 103.29000091552734,
+          "total": 0.5983,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.192,
+            "trend": 1.0,
+            "mean_rev": -0.376,
+            "regime_fit": 0.3
+          },
+          "ret20": 17.04,
+          "ret5": 9.14
+        },
+        {
+          "ticker": "HPQ",
+          "price": 31.895000457763672,
+          "total": 0.5929,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.279,
+            "trend": 1.0,
+            "mean_rev": -0.047,
+            "regime_fit": 0.3
+          },
+          "ret20": 11.47,
+          "ret5": 16.66
+        },
+        {
+          "ticker": "FNGU",
+          "price": 24.420000076293945,
+          "total": 0.5903,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.104,
+            "trend": 0.5,
+            "mean_rev": -0.176,
+            "regime_fit": 1.0
+          },
+          "ret20": 22.16,
+          "ret5": 31.79
+        },
+        {
+          "ticker": "HUM",
+          "price": 434.239990234375,
+          "total": 0.5875,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.304,
+            "trend": 1.0,
+            "mean_rev": -0.03,
+            "regime_fit": 0.3
+          },
+          "ret20": 13.18,
+          "ret5": 4.13
+        },
+        {
+          "ticker": "MRNA",
+          "price": 249.83999633789062,
+          "total": 0.5857,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.323,
+            "trend": 1.0,
+            "mean_rev": 0.031,
+            "regime_fit": 0.3
+          },
+          "ret20": 17.8,
+          "ret5": 14.28
+        },
+        {
+          "ticker": "DIS",
+          "price": 134.93499755859375,
+          "total": 0.5835,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.28,
+            "trend": 1.0,
+            "mean_rev": -0.228,
+            "regime_fit": 0.3
+          },
+          "ret20": 13.07,
+          "ret5": 4.83
+        },
+        {
+          "ticker": "APP",
+          "price": 496.42999267578125,
+          "total": 0.5801,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.256,
+            "trend": 1.0,
+            "mean_rev": -0.418,
+            "regime_fit": 0.3
+          },
+          "ret20": 32.76,
+          "ret5": 14.77
+        }
+      ],
+      "prev_mode": "trend_following"
     }
   ],
   "inception_date": "2026-08-11",
   "pending_orders": [],
-  "active_mode": "trend_following",
+  "active_mode": "momentum",
   "mode_history": {
     "2026-08-12": "momentum",
     "2026-08-14": "momentum",
@@ -24448,7 +24619,8 @@
     "2026-12-17": "defensive",
     "2026-12-18": "mean_reversion",
     "2026-12-21": "defensive",
-    "2026-12-22": "trend_following"
+    "2026-12-22": "trend_following",
+    "2026-12-23": "momentum"
   },
   "mode_pnl": {
     "momentum": [
@@ -24496,7 +24668,6 @@
       5.38
     ],
     "mean_reversion": [
-      2.35,
       1.31,
       -1.66,
       3.43,
@@ -24515,7 +24686,8 @@
       -2.5,
       -3.89,
       0.57,
-      0.41
+      0.41,
+      2.32
     ],
     "defensive": [
       -9.18,
@@ -24542,154 +24714,154 @@
   },
   "last_backtest": [
     {
-      "mode": "trend_following",
-      "avg_return": 4.902,
-      "picks": [
-        "CIBR",
-        "UNG",
-        "BIIB",
-        "AKAM",
-        "OKTA"
-      ],
-      "raw": [
-        {
-          "ticker": "CIBR",
-          "return": 9.32,
-          "score": 0.8316
-        },
-        {
-          "ticker": "UNG",
-          "return": -4.7,
-          "score": 0.7323
-        },
-        {
-          "ticker": "BIIB",
-          "return": 1.41,
-          "score": 0.7259
-        },
-        {
-          "ticker": "AKAM",
-          "return": 9.15,
-          "score": 0.7195
-        },
-        {
-          "ticker": "OKTA",
-          "return": 9.33,
-          "score": 0.7192
-        }
-      ]
-    },
-    {
       "mode": "momentum",
-      "avg_return": 3.218,
+      "avg_return": 11.834,
       "picks": [
-        "CIBR",
-        "UNG",
-        "AKAM",
+        "JBL",
+        "IBM",
         "BIIB",
-        "TKO"
+        "APP",
+        "CIBR"
       ],
       "raw": [
         {
-          "ticker": "CIBR",
-          "return": 9.32,
-          "score": 0.6806
+          "ticker": "JBL",
+          "return": 26.37,
+          "score": 0.8165
         },
         {
-          "ticker": "UNG",
-          "return": -4.7,
-          "score": 0.6432
-        },
-        {
-          "ticker": "AKAM",
-          "return": 9.15,
-          "score": 0.6378
+          "ticker": "IBM",
+          "return": 5.23,
+          "score": 0.707
         },
         {
           "ticker": "BIIB",
-          "return": 1.41,
-          "score": 0.636
+          "return": 2.24,
+          "score": 0.6963
         },
         {
-          "ticker": "TKO",
-          "return": 0.91,
-          "score": 0.6284
-        }
-      ]
-    },
-    {
-      "mode": "mean_reversion",
-      "avg_return": 2.43,
-      "picks": [
-        "GILD",
-        "ACGL",
-        "GIS",
-        "AFL",
-        "NI"
-      ],
-      "raw": [
-        {
-          "ticker": "GILD",
-          "return": 4.52,
-          "score": 0.4122
+          "ticker": "APP",
+          "return": 14.77,
+          "score": 0.6821
         },
         {
-          "ticker": "ACGL",
-          "return": 3.14,
-          "score": 0.3729
-        },
-        {
-          "ticker": "GIS",
-          "return": -1.22,
-          "score": 0.3607
-        },
-        {
-          "ticker": "AFL",
-          "return": 3.1,
-          "score": 0.3601
-        },
-        {
-          "ticker": "NI",
-          "return": 2.61,
-          "score": 0.3595
+          "ticker": "CIBR",
+          "return": 10.56,
+          "score": 0.6778
         }
       ]
     },
     {
       "mode": "defensive",
-      "avg_return": 2.25,
+      "avg_return": 5.56,
       "picks": [
         "CIBR",
+        "XBI",
         "INDA",
         "XLC",
-        "XBI",
-        "UNG"
+        "ARKG"
       ],
       "raw": [
         {
           "ticker": "CIBR",
-          "return": 9.32,
-          "score": 0.8141
-        },
-        {
-          "ticker": "INDA",
-          "return": -1.79,
-          "score": 0.7585
-        },
-        {
-          "ticker": "XLC",
-          "return": 7.68,
-          "score": 0.7248
+          "return": 10.56,
+          "score": 0.8115
         },
         {
           "ticker": "XBI",
-          "return": 0.74,
-          "score": 0.5061
+          "return": 1.2,
+          "score": 0.7999
         },
         {
-          "ticker": "UNG",
-          "return": -4.7,
-          "score": 0.4489
+          "ticker": "INDA",
+          "return": -2.12,
+          "score": 0.7635
+        },
+        {
+          "ticker": "XLC",
+          "return": 8.25,
+          "score": 0.7551
+        },
+        {
+          "ticker": "ARKG",
+          "return": 9.91,
+          "score": 0.6757
+        }
+      ]
+    },
+    {
+      "mode": "trend_following",
+      "avg_return": 3.768,
+      "picks": [
+        "CIBR",
+        "IBM",
+        "XBI",
+        "BIIB",
+        "RKT"
+      ],
+      "raw": [
+        {
+          "ticker": "CIBR",
+          "return": 10.56,
+          "score": 0.8298
+        },
+        {
+          "ticker": "IBM",
+          "return": 5.23,
+          "score": 0.7531
+        },
+        {
+          "ticker": "XBI",
+          "return": 1.2,
+          "score": 0.7492
+        },
+        {
+          "ticker": "BIIB",
+          "return": 2.24,
+          "score": 0.746
+        },
+        {
+          "ticker": "RKT",
+          "return": -0.39,
+          "score": 0.7419
+        }
+      ]
+    },
+    {
+      "mode": "mean_reversion",
+      "avg_return": 1.378,
+      "picks": [
+        "LYB",
+        "EVRG",
+        "GIS",
+        "ERIE",
+        "AMP"
+      ],
+      "raw": [
+        {
+          "ticker": "LYB",
+          "return": 1.12,
+          "score": 0.4621
+        },
+        {
+          "ticker": "EVRG",
+          "return": 3.69,
+          "score": 0.4423
+        },
+        {
+          "ticker": "GIS",
+          "return": -1.61,
+          "score": 0.4292
+        },
+        {
+          "ticker": "ERIE",
+          "return": -1.31,
+          "score": 0.3978
+        },
+        {
+          "ticker": "AMP",
+          "return": 5.0,
+          "score": 0.3971
         }
       ]
     }
