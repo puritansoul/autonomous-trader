@@ -1,95 +1,77 @@
 {
-  "capital": -2016.56,
+  "capital": 486.67,
   "positions": {
-    "TQQQ": {
-      "shares": 14,
-      "cost_per_share": 80.527,
-      "cost": 1127.38,
-      "entry_date": "2026-09-23",
+    "ECHO": {
+      "shares": 9,
+      "cost_per_share": 100.71,
+      "cost": 906.39,
+      "entry_date": "2026-12-23",
       "top_signal": "momentum",
-      "entry_mode": "trend_following",
-      "thesis": "score +0.823 \u00b7 led by momentum \u00b7 mode trend_following"
+      "entry_mode": "momentum",
+      "thesis": "score +0.646 \u00b7 led by momentum \u00b7 mode momentum"
     },
-    "FBTC": {
-      "shares": 13,
-      "cost_per_share": 72.9,
-      "cost": 947.7,
-      "entry_date": "2026-09-24",
-      "top_signal": "trend",
-      "entry_mode": "defensive",
-      "thesis": "score +0.806 \u00b7 led by trend \u00b7 mode defensive"
-    },
-    "SOXL": {
-      "shares": 7,
-      "cost_per_share": 148.555,
-      "cost": 1039.88,
-      "entry_date": "2026-10-01",
-      "top_signal": "momentum",
-      "entry_mode": "defensive",
-      "thesis": "score +0.820 \u00b7 led by momentum \u00b7 mode defensive"
-    },
-    "SOXX": {
-      "shares": 1,
-      "cost_per_share": 569.193,
-      "cost": 569.19,
-      "entry_date": "2026-10-01",
-      "top_signal": "momentum",
-      "entry_mode": "defensive",
-      "thesis": "score +0.808 \u00b7 led by momentum \u00b7 mode defensive"
-    },
-    "TECL": {
-      "shares": 3,
-      "cost_per_share": 250.0,
-      "cost": 750.0,
-      "entry_date": "2026-10-02",
-      "top_signal": "momentum",
-      "entry_mode": "trend_following",
-      "thesis": "score +0.820 \u00b7 led by momentum \u00b7 mode trend_following"
-    },
-    "CIBR": {
-      "shares": 10,
-      "cost_per_share": 105.02,
-      "cost": 1050.2,
-      "entry_date": "2026-10-02",
-      "top_signal": "trend",
-      "entry_mode": "trend_following",
-      "thesis": "score +0.800 \u00b7 led by trend \u00b7 mode trend_following"
-    },
-    "EWZ": {
-      "shares": 34,
-      "cost_per_share": 42.78,
-      "cost": 1454.52,
-      "entry_date": "2026-10-05",
-      "top_signal": "momentum",
-      "entry_mode": "defensive",
-      "thesis": "score +0.849 \u00b7 led by momentum \u00b7 mode defensive"
-    },
-    "FNGU": {
-      "shares": 31,
-      "cost_per_share": 35.02,
-      "cost": 1085.62,
-      "entry_date": "2026-10-05",
-      "top_signal": "trend",
-      "entry_mode": "defensive",
-      "thesis": "score +0.773 \u00b7 led by trend \u00b7 mode defensive"
-    },
-    "MRVL": {
+    "XLC": {
       "shares": 8,
-      "cost_per_share": 280.995,
-      "cost": 2247.96,
-      "entry_date": "2026-10-07",
+      "cost_per_share": 116.58,
+      "cost": 932.64,
+      "entry_date": "2026-12-23",
       "top_signal": "momentum",
       "entry_mode": "momentum",
-      "thesis": "score +0.611 \u00b7 led by momentum \u00b7 mode momentum"
+      "thesis": "score +0.645 \u00b7 led by momentum \u00b7 mode momentum"
     },
-    "MRNA": {
-      "shares": 12,
-      "cost_per_share": 183.01,
-      "cost": 2196.12,
-      "entry_date": "2026-10-07",
+    "COHR": {
+      "shares": 3,
+      "cost_per_share": 243.19,
+      "cost": 729.57,
+      "entry_date": "2026-12-23",
       "top_signal": "momentum",
       "entry_mode": "momentum",
-      "thesis": "score +0.585 \u00b7 led by momentum \u00b7 mode momentum"
+      "thesis": "score +0.638 \u00b7 led by momentum \u00b7 mode momentum"
+    },
+    "ARKW": {
+      "shares": 6,
+      "cost_per_share": 145.85,
+      "cost": 875.1,
+      "entry_date": "2026-12-23",
+      "top_signal": "momentum",
+      "entry_mode": "momentum",
+      "thesis": "score +0.637 \u00b7 led by momentum \u00b7 mode momentum"
+    },
+    "TKO": {
+      "shares": 3,
+      "cost_per_share": 225.0,
+      "cost": 675.0,
+      "entry_date": "2026-12-23",
+      "top_signal": "momentum",
+      "entry_mode": "momentum",
+      "thesis": "score +0.636 \u00b7 led by momentum \u00b7 mode momentum"
+    },
+    "HPQ": {
+      "shares": 30,
+      "cost_per_share": 31.86,
+      "cost": 955.8,
+      "entry_date": "2026-12-23",
+      "top_signal": "momentum",
+      "entry_mode": "momentum",
+      "thesis": "score +0.622 \u00b7 led by momentum \u00b7 mode momentum"
+    },
+    "HUM": {
+      "shares": 2,
+      "cost_per_share": 425.0,
+      "cost": 850.0,
+      "entry_date": "2026-12-23",
+      "top_signal": "momentum",
+      "entry_mode": "momentum",
+      "thesis": "score +0.622 \u00b7 led by momentum \u00b7 mode momentum"
+    },
+    "DIS": {
+      "shares": 7,
+      "cost_per_share": 133.48,
+      "cost": 934.36,
+      "entry_date": "2026-12-23",
+      "top_signal": "momentum",
+      "entry_mode": "momentum",
+      "thesis": "score +0.616 \u00b7 led by momentum \u00b7 mode momentum"
     }
   },
   "closed": [
@@ -1254,6 +1236,146 @@
       "reason": "rotation \u2192 MRNA (score +0.21)",
       "top_signal": "trend",
       "entry_mode": "defensive"
+    },
+    {
+      "ticker": "TQQQ",
+      "entry_date": "2026-09-23",
+      "exit_date": "2026-12-23",
+      "entry_price": 80.527,
+      "exit_price": 51.6,
+      "shares": 14,
+      "cost": 1127.38,
+      "pnl": -404.98,
+      "pnl_pct": -35.92,
+      "reason": "stop loss (-33.3%)",
+      "top_signal": "momentum",
+      "entry_mode": "trend_following"
+    },
+    {
+      "ticker": "FBTC",
+      "entry_date": "2026-09-24",
+      "exit_date": "2026-12-23",
+      "entry_price": 72.9,
+      "exit_price": 40.59,
+      "shares": 13,
+      "cost": 947.7,
+      "pnl": -420.03,
+      "pnl_pct": -44.32,
+      "reason": "stop loss (-43.7%)",
+      "top_signal": "trend",
+      "entry_mode": "defensive"
+    },
+    {
+      "ticker": "SOXL",
+      "entry_date": "2026-10-01",
+      "exit_date": "2026-12-23",
+      "entry_price": 148.555,
+      "exit_price": 36.51,
+      "shares": 7,
+      "cost": 1039.88,
+      "pnl": -784.32,
+      "pnl_pct": -75.42,
+      "reason": "stop loss (-73.0%)",
+      "top_signal": "momentum",
+      "entry_mode": "defensive"
+    },
+    {
+      "ticker": "SOXX",
+      "entry_date": "2026-10-01",
+      "exit_date": "2026-12-23",
+      "entry_price": 191.816,
+      "exit_price": 138.715,
+      "shares": 3,
+      "cost": 575.45,
+      "pnl": -159.3,
+      "pnl_pct": -27.68,
+      "reason": "stop loss (-25.4%)",
+      "top_signal": "momentum",
+      "entry_mode": "defensive"
+    },
+    {
+      "ticker": "TECL",
+      "entry_date": "2026-10-02",
+      "exit_date": "2026-12-23",
+      "entry_price": 250.0,
+      "exit_price": 92.42,
+      "shares": 3,
+      "cost": 750.0,
+      "pnl": -472.74,
+      "pnl_pct": -63.03,
+      "reason": "stop loss (-61.0%)",
+      "top_signal": "momentum",
+      "entry_mode": "trend_following"
+    },
+    {
+      "ticker": "CIBR",
+      "entry_date": "2026-10-02",
+      "exit_date": "2026-12-23",
+      "entry_price": 105.02,
+      "exit_price": 116.98,
+      "shares": 10,
+      "cost": 1050.2,
+      "pnl": 119.6,
+      "pnl_pct": 11.39,
+      "reason": "max hold 82d",
+      "top_signal": "trend",
+      "entry_mode": "trend_following"
+    },
+    {
+      "ticker": "EWZ",
+      "entry_date": "2026-10-05",
+      "exit_date": "2026-12-23",
+      "entry_price": 42.78,
+      "exit_price": 29.85,
+      "shares": 34,
+      "cost": 1454.52,
+      "pnl": -439.62,
+      "pnl_pct": -30.22,
+      "reason": "stop loss (-29.3%)",
+      "top_signal": "momentum",
+      "entry_mode": "defensive"
+    },
+    {
+      "ticker": "FNGU",
+      "entry_date": "2026-10-05",
+      "exit_date": "2026-12-23",
+      "entry_price": 35.02,
+      "exit_price": 23.73,
+      "shares": 31,
+      "cost": 1085.62,
+      "pnl": -349.99,
+      "pnl_pct": -32.24,
+      "reason": "stop loss (-29.6%)",
+      "top_signal": "trend",
+      "entry_mode": "defensive"
+    },
+    {
+      "ticker": "MRVL",
+      "entry_date": "2026-10-07",
+      "exit_date": "2026-12-23",
+      "entry_price": 280.995,
+      "exit_price": 158.01,
+      "shares": 8,
+      "cost": 2247.96,
+      "pnl": -983.88,
+      "pnl_pct": -43.77,
+      "reason": "stop loss (-41.4%)",
+      "top_signal": "momentum",
+      "entry_mode": "momentum"
+    },
+    {
+      "ticker": "MRNA",
+      "entry_date": "2026-10-07",
+      "exit_date": "2026-12-23",
+      "entry_price": 183.01,
+      "exit_price": 248.22,
+      "shares": 12,
+      "cost": 2196.12,
+      "pnl": 782.52,
+      "pnl_pct": 35.63,
+      "reason": "take profit (+37.8%)",
+      "top_signal": "momentum",
+      "entry_mode": "momentum"
     }
   ],
   "nav_history": {
@@ -1297,7 +1419,8 @@
     "2026-10-02": 10673.09,
     "2026-10-05": 10855.87,
     "2026-10-06": 10824.64,
-    "2026-10-07": 10719.61
+    "2026-10-07": 10719.61,
+    "2026-12-23": 7468.5
   },
   "signal_weights": {
     "momentum": 0.5,
@@ -1347,7 +1470,8 @@
     "2026-10-02": "bull",
     "2026-10-05": "bull",
     "2026-10-06": "bull",
-    "2026-10-07": "bull"
+    "2026-10-07": "bull",
+    "2026-12-23": "bull"
   },
   "daily_log": [
     {
@@ -10393,6 +10517,433 @@
         }
       ],
       "prev_mode": "defensive"
+    },
+    {
+      "date": "2026-12-23",
+      "thesis": "Regime: BULL\nVIX 15.7 \u00b7 SPY trend mixed \u00b7 risk appetite up\nStrategy mode: momentum \u2014 Chase price strength and volume breakouts\nBacktest (5d): momentum +12.09%  |  defensive +5.76%  |  trend following +3.91%  |  mean reversion +1.64%\nExited 10 position(s): TQQQ -405 (stop loss (-33.3%)), FBTC -420 (stop loss (-43.7%)), SOXL -784 (stop loss (-73.0%)), SOXX -159 (stop loss (-25.4%)), TECL -473 (stop loss (-61.0%)), CIBR +120 (max hold 82d), EWZ -440 (stop loss (-29.3%)), FNGU -350 (stop loss (-29.6%)), MRVL -984 (stop loss (-41.4%)), MRNA +783 (take profit (+37.8%))\nEntered 8 position(s):\n  ECHO $100.71 \u00d7 9 shares (score +0.646, led by momentum)\n  XLC $116.58 \u00d7 8 shares (score +0.645, led by momentum)\n  COHR $243.19 \u00d7 3 shares (score +0.638, led by momentum)\n  ARKW $145.85 \u00d7 6 shares (score +0.637, led by momentum)\n  TKO $225.00 \u00d7 3 shares (score +0.636, led by momentum)\n  HPQ $31.86 \u00d7 30 shares (score +0.622, led by momentum)\n  HUM $425.00 \u00d7 2 shares (score +0.622, led by momentum)\n  DIS $133.48 \u00d7 7 shares (score +0.616, led by momentum)\nTop candidates screened: ECHO +0.646, XLC +0.645, CIBR +0.644\nSignal weights: momentum 50% \u00b7 volume 25% \u00b7 trend 15% \u00b7 mean_rev 5% \u00b7 regime_fit 5%",
+      "buys": [
+        {
+          "ticker": "ECHO",
+          "price": 100.71,
+          "total": 0.6458,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.003,
+            "trend": 1.0,
+            "mean_rev": -0.369,
+            "regime_fit": 0.3
+          },
+          "ret20": 16.77,
+          "ret5": 8.89,
+          "shares": 9,
+          "cost": 906.39,
+          "top_signal": "momentum"
+        },
+        {
+          "ticker": "XLC",
+          "price": 116.58,
+          "total": 0.6448,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.162,
+            "trend": 1.0,
+            "mean_rev": -0.293,
+            "regime_fit": 1.0
+          },
+          "ret20": 12.93,
+          "ret5": 8.32,
+          "shares": 8,
+          "cost": 932.64,
+          "top_signal": "momentum"
+        },
+        {
+          "ticker": "COHR",
+          "price": 243.19,
+          "total": 0.6384,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.105,
+            "trend": 1.0,
+            "mean_rev": -0.007,
+            "regime_fit": 0.3
+          },
+          "ret20": 21.28,
+          "ret5": 4.2,
+          "shares": 3,
+          "cost": 729.57,
+          "top_signal": "momentum"
+        },
+        {
+          "ticker": "ARKW",
+          "price": 145.85,
+          "total": 0.6366,
+          "scores": {
+            "momentum": 1.0,
+            "volume": 0.091,
+            "trend": 0.5,
+            "mean_rev": -0.224,
+            "regime_fit": 1.0
+          },
+          "ret20": 11.97,
+          "ret5": 10.9,
+          "shares": 6,
+          "cost": 875.1,
+          "top_signal": "momentum"
+        },
+        {
+          "ticker": "TKO",
+          "price": 225.0,
+          "total": 0.6363,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.035,
+            "trend": 1.0,
+            "mean_rev": -0.4,
+            "regime_fit": 0.3
+          },
+          "ret20": 21.36,
+          "ret5": 1.34,
+          "shares": 3,
+          "cost": 675.0,
+          "top_signal": "momentum"
+        },
+        {
+          "ticker": "HPQ",
+          "price": 31.86,
+          "total": 0.6224,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.158,
+            "trend": 1.0,
+            "mean_rev": -0.06,
+            "regime_fit": 0.3
+          },
+          "ret20": 11.91,
+          "ret5": 17.12,
+          "shares": 30,
+          "cost": 955.8,
+          "top_signal": "momentum"
+        },
+        {
+          "ticker": "HUM",
+          "price": 425.0,
+          "total": 0.622,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.165,
+            "trend": 1.0,
+            "mean_rev": -0.037,
+            "regime_fit": 0.3
+          },
+          "ret20": 13.31,
+          "ret5": 4.25,
+          "shares": 2,
+          "cost": 850.0,
+          "top_signal": "momentum"
+        },
+        {
+          "ticker": "DIS",
+          "price": 133.48,
+          "total": 0.6156,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.152,
+            "trend": 1.0,
+            "mean_rev": -0.228,
+            "regime_fit": 0.3
+          },
+          "ret20": 13.07,
+          "ret5": 4.83,
+          "shares": 7,
+          "cost": 934.36,
+          "top_signal": "momentum"
+        }
+      ],
+      "exits": [
+        {
+          "ticker": "TQQQ",
+          "entry_date": "2026-09-23",
+          "exit_date": "2026-12-23",
+          "entry_price": 80.527,
+          "exit_price": 51.6,
+          "shares": 14,
+          "cost": 1127.38,
+          "pnl": -404.98,
+          "pnl_pct": -35.92,
+          "reason": "stop loss (-33.3%)",
+          "top_signal": "momentum",
+          "entry_mode": "trend_following"
+        },
+        {
+          "ticker": "FBTC",
+          "entry_date": "2026-09-24",
+          "exit_date": "2026-12-23",
+          "entry_price": 72.9,
+          "exit_price": 40.59,
+          "shares": 13,
+          "cost": 947.7,
+          "pnl": -420.03,
+          "pnl_pct": -44.32,
+          "reason": "stop loss (-43.7%)",
+          "top_signal": "trend",
+          "entry_mode": "defensive"
+        },
+        {
+          "ticker": "SOXL",
+          "entry_date": "2026-10-01",
+          "exit_date": "2026-12-23",
+          "entry_price": 148.555,
+          "exit_price": 36.51,
+          "shares": 7,
+          "cost": 1039.88,
+          "pnl": -784.32,
+          "pnl_pct": -75.42,
+          "reason": "stop loss (-73.0%)",
+          "top_signal": "momentum",
+          "entry_mode": "defensive"
+        },
+        {
+          "ticker": "SOXX",
+          "entry_date": "2026-10-01",
+          "exit_date": "2026-12-23",
+          "entry_price": 191.816,
+          "exit_price": 138.715,
+          "shares": 3,
+          "cost": 575.45,
+          "pnl": -159.3,
+          "pnl_pct": -27.68,
+          "reason": "stop loss (-25.4%)",
+          "top_signal": "momentum",
+          "entry_mode": "defensive"
+        },
+        {
+          "ticker": "TECL",
+          "entry_date": "2026-10-02",
+          "exit_date": "2026-12-23",
+          "entry_price": 250.0,
+          "exit_price": 92.42,
+          "shares": 3,
+          "cost": 750.0,
+          "pnl": -472.74,
+          "pnl_pct": -63.03,
+          "reason": "stop loss (-61.0%)",
+          "top_signal": "momentum",
+          "entry_mode": "trend_following"
+        },
+        {
+          "ticker": "CIBR",
+          "entry_date": "2026-10-02",
+          "exit_date": "2026-12-23",
+          "entry_price": 105.02,
+          "exit_price": 116.98,
+          "shares": 10,
+          "cost": 1050.2,
+          "pnl": 119.6,
+          "pnl_pct": 11.39,
+          "reason": "max hold 82d",
+          "top_signal": "trend",
+          "entry_mode": "trend_following"
+        },
+        {
+          "ticker": "EWZ",
+          "entry_date": "2026-10-05",
+          "exit_date": "2026-12-23",
+          "entry_price": 42.78,
+          "exit_price": 29.85,
+          "shares": 34,
+          "cost": 1454.52,
+          "pnl": -439.62,
+          "pnl_pct": -30.22,
+          "reason": "stop loss (-29.3%)",
+          "top_signal": "momentum",
+          "entry_mode": "defensive"
+        },
+        {
+          "ticker": "FNGU",
+          "entry_date": "2026-10-05",
+          "exit_date": "2026-12-23",
+          "entry_price": 35.02,
+          "exit_price": 23.73,
+          "shares": 31,
+          "cost": 1085.62,
+          "pnl": -349.99,
+          "pnl_pct": -32.24,
+          "reason": "stop loss (-29.6%)",
+          "top_signal": "trend",
+          "entry_mode": "defensive"
+        },
+        {
+          "ticker": "MRVL",
+          "entry_date": "2026-10-07",
+          "exit_date": "2026-12-23",
+          "entry_price": 280.995,
+          "exit_price": 158.01,
+          "shares": 8,
+          "cost": 2247.96,
+          "pnl": -983.88,
+          "pnl_pct": -43.77,
+          "reason": "stop loss (-41.4%)",
+          "top_signal": "momentum",
+          "entry_mode": "momentum"
+        },
+        {
+          "ticker": "MRNA",
+          "entry_date": "2026-10-07",
+          "exit_date": "2026-12-23",
+          "entry_price": 183.01,
+          "exit_price": 248.22,
+          "shares": 12,
+          "cost": 2196.12,
+          "pnl": 782.52,
+          "pnl_pct": 35.63,
+          "reason": "take profit (+37.8%)",
+          "top_signal": "momentum",
+          "entry_mode": "momentum"
+        }
+      ],
+      "scores_top": [
+        {
+          "ticker": "ECHO",
+          "price": 103.05000305175781,
+          "total": 0.6458,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.003,
+            "trend": 1.0,
+            "mean_rev": -0.369,
+            "regime_fit": 0.3
+          },
+          "ret20": 16.77,
+          "ret5": 8.89
+        },
+        {
+          "ticker": "XLC",
+          "price": 116.62000274658203,
+          "total": 0.6448,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.162,
+            "trend": 1.0,
+            "mean_rev": -0.293,
+            "regime_fit": 1.0
+          },
+          "ret20": 12.93,
+          "ret5": 8.32
+        },
+        {
+          "ticker": "CIBR",
+          "price": 118.20999908447266,
+          "total": 0.6437,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.142,
+            "trend": 1.0,
+            "mean_rev": -0.415,
+            "regime_fit": 1.0
+          },
+          "ret20": 24.66,
+          "ret5": 10.71
+        },
+        {
+          "ticker": "COHR",
+          "price": 261.7300109863281,
+          "total": 0.6384,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.105,
+            "trend": 1.0,
+            "mean_rev": -0.007,
+            "regime_fit": 0.3
+          },
+          "ret20": 21.28,
+          "ret5": 4.2
+        },
+        {
+          "ticker": "ARKW",
+          "price": 148.32000732421875,
+          "total": 0.6366,
+          "scores": {
+            "momentum": 1.0,
+            "volume": 0.091,
+            "trend": 0.5,
+            "mean_rev": -0.224,
+            "regime_fit": 1.0
+          },
+          "ret20": 11.97,
+          "ret5": 10.9
+        },
+        {
+          "ticker": "TKO",
+          "price": 223.8699951171875,
+          "total": 0.6363,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.035,
+            "trend": 1.0,
+            "mean_rev": -0.4,
+            "regime_fit": 0.3
+          },
+          "ret20": 21.36,
+          "ret5": 1.34
+        },
+        {
+          "ticker": "HPQ",
+          "price": 32.02000045776367,
+          "total": 0.6224,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.158,
+            "trend": 1.0,
+            "mean_rev": -0.06,
+            "regime_fit": 0.3
+          },
+          "ret20": 11.91,
+          "ret5": 17.12
+        },
+        {
+          "ticker": "HUM",
+          "price": 434.760009765625,
+          "total": 0.622,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.165,
+            "trend": 1.0,
+            "mean_rev": -0.037,
+            "regime_fit": 0.3
+          },
+          "ret20": 13.31,
+          "ret5": 4.25
+        },
+        {
+          "ticker": "DIS",
+          "price": 134.94000244140625,
+          "total": 0.6156,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.152,
+            "trend": 1.0,
+            "mean_rev": -0.228,
+            "regime_fit": 0.3
+          },
+          "ret20": 13.07,
+          "ret5": 4.83
+        },
+        {
+          "ticker": "PWR",
+          "price": 664.8499755859375,
+          "total": 0.6152,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.213,
+            "trend": 1.0,
+            "mean_rev": 0.067,
+            "regime_fit": 0.3
+          },
+          "ret20": 9.17,
+          "ret5": 14.37
+        }
+      ],
+      "prev_mode": "momentum"
     }
   ],
   "inception_date": "2026-08-11",
@@ -10438,12 +10989,11 @@
     "2026-10-02": "trend_following",
     "2026-10-05": "defensive",
     "2026-10-06": "defensive",
-    "2026-10-07": "momentum"
+    "2026-10-07": "momentum",
+    "2026-12-23": "momentum"
   },
   "mode_pnl": {
     "momentum": [
-      -2.51,
-      -8.76,
       -5.08,
       -5.78,
       10.55,
@@ -10461,12 +11011,11 @@
       -10.09,
       5.74,
       -2.92,
-      12.3
+      12.3,
+      -43.77,
+      35.63
     ],
     "trend_following": [
-      3.93,
-      2.66,
-      -2.63,
       -0.97,
       -2.44,
       2.37,
@@ -10483,7 +11032,10 @@
       -1.0,
       5.57,
       2.72,
-      -6.09
+      -6.09,
+      -35.92,
+      -63.03,
+      11.39
     ],
     "mean_reversion": [
       -7.68,
@@ -10516,159 +11068,164 @@
       1.7,
       2.89,
       199.12,
-      -1.97
+      -1.97,
+      -44.32,
+      -75.42,
+      -27.68,
+      -30.22,
+      -32.24
     ]
   },
   "last_backtest": [
     {
       "mode": "momentum",
-      "avg_return": 5.842,
+      "avg_return": 12.09,
       "picks": [
-        "RVTY",
-        "MRNA",
-        "MU",
-        "HPE",
-        "NTAP"
+        "JBL",
+        "IBM",
+        "BIIB",
+        "APP",
+        "CIBR"
       ],
       "raw": [
         {
-          "ticker": "RVTY",
-          "return": 1.71,
-          "score": 0.7557
+          "ticker": "JBL",
+          "return": 27.4,
+          "score": 0.8165
         },
         {
-          "ticker": "MRNA",
-          "return": -0.28,
-          "score": 0.6826
+          "ticker": "IBM",
+          "return": 5.44,
+          "score": 0.707
         },
         {
-          "ticker": "MU",
-          "return": 1.14,
-          "score": 0.682
+          "ticker": "BIIB",
+          "return": 2.12,
+          "score": 0.6963
         },
         {
-          "ticker": "HPE",
-          "return": 14.31,
-          "score": 0.6742
+          "ticker": "APP",
+          "return": 14.78,
+          "score": 0.6821
         },
         {
-          "ticker": "NTAP",
-          "return": 12.33,
-          "score": 0.6707
-        }
-      ]
-    },
-    {
-      "mode": "mean_reversion",
-      "avg_return": 2.94,
-      "picks": [
-        "JNK",
-        "FICO",
-        "XLF",
-        "HYG",
-        "O"
-      ],
-      "raw": [
-        {
-          "ticker": "JNK",
-          "return": 0.51,
-          "score": 0.4867
-        },
-        {
-          "ticker": "FICO",
-          "return": 13.89,
-          "score": 0.4683
-        },
-        {
-          "ticker": "XLF",
-          "return": 0.61,
-          "score": 0.4147
-        },
-        {
-          "ticker": "HYG",
-          "return": 0.33,
-          "score": 0.4107
-        },
-        {
-          "ticker": "O",
-          "return": -0.64,
-          "score": 0.3971
-        }
-      ]
-    },
-    {
-      "mode": "trend_following",
-      "avg_return": 1.21,
-      "picks": [
-        "TECL",
-        "TQQQ",
-        "SOXX",
-        "ARKG",
-        "ETHA"
-      ],
-      "raw": [
-        {
-          "ticker": "TECL",
-          "return": 7.47,
-          "score": 0.8229
-        },
-        {
-          "ticker": "TQQQ",
-          "return": 6.45,
-          "score": 0.8215
-        },
-        {
-          "ticker": "SOXX",
-          "return": 1.88,
-          "score": 0.8142
-        },
-        {
-          "ticker": "ARKG",
-          "return": -6.01,
-          "score": 0.8122
-        },
-        {
-          "ticker": "ETHA",
-          "return": -3.74,
-          "score": 0.7657
+          "ticker": "CIBR",
+          "return": 10.71,
+          "score": 0.6778
         }
       ]
     },
     {
       "mode": "defensive",
-      "avg_return": 1.21,
+      "avg_return": 5.756,
       "picks": [
-        "TQQQ",
-        "SOXX",
-        "TECL",
-        "ETHA",
+        "CIBR",
+        "XBI",
+        "INDA",
+        "XLC",
         "ARKG"
       ],
       "raw": [
         {
-          "ticker": "TQQQ",
-          "return": 6.45,
-          "score": 0.8082
+          "ticker": "CIBR",
+          "return": 10.71,
+          "score": 0.8115
         },
         {
-          "ticker": "SOXX",
-          "return": 1.88,
-          "score": 0.8061
+          "ticker": "XBI",
+          "return": 1.37,
+          "score": 0.7999
         },
         {
-          "ticker": "TECL",
-          "return": 7.47,
-          "score": 0.8059
+          "ticker": "INDA",
+          "return": -1.82,
+          "score": 0.7635
         },
         {
-          "ticker": "ETHA",
-          "return": -3.74,
-          "score": 0.7868
+          "ticker": "XLC",
+          "return": 8.32,
+          "score": 0.7551
         },
         {
           "ticker": "ARKG",
-          "return": -6.01,
-          "score": 0.7805
+          "return": 10.2,
+          "score": 0.6757
+        }
+      ]
+    },
+    {
+      "mode": "trend_following",
+      "avg_return": 3.914,
+      "picks": [
+        "CIBR",
+        "IBM",
+        "XBI",
+        "BIIB",
+        "RKT"
+      ],
+      "raw": [
+        {
+          "ticker": "CIBR",
+          "return": 10.71,
+          "score": 0.8298
+        },
+        {
+          "ticker": "IBM",
+          "return": 5.44,
+          "score": 0.7531
+        },
+        {
+          "ticker": "XBI",
+          "return": 1.37,
+          "score": 0.7492
+        },
+        {
+          "ticker": "BIIB",
+          "return": 2.12,
+          "score": 0.746
+        },
+        {
+          "ticker": "RKT",
+          "return": -0.07,
+          "score": 0.7419
+        }
+      ]
+    },
+    {
+      "mode": "mean_reversion",
+      "avg_return": 1.64,
+      "picks": [
+        "LYB",
+        "EVRG",
+        "GIS",
+        "ERIE",
+        "AMP"
+      ],
+      "raw": [
+        {
+          "ticker": "LYB",
+          "return": 0.82,
+          "score": 0.4621
+        },
+        {
+          "ticker": "EVRG",
+          "return": 4.05,
+          "score": 0.4423
+        },
+        {
+          "ticker": "GIS",
+          "return": -1.4,
+          "score": 0.4292
+        },
+        {
+          "ticker": "ERIE",
+          "return": -0.4,
+          "score": 0.3978
+        },
+        {
+          "ticker": "AMP",
+          "return": 5.13,
+          "score": 0.3971
         }
       ]
     }

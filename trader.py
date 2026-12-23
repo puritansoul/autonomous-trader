@@ -981,6 +981,114 @@ def build_report(state: dict, prices: pd.DataFrame,
           <polyline points="{spark_pts}" fill="none" stroke="{col_s}" stroke-width="2"/>
         </svg>"""
 
+    # ── Trade analytics ───────────────────────────────────────────────────────
+    real_pnl    = sum(t["pnl"] for t in closed)
+    winners     = [t for t in closed if t["pnl"] > 0]
+    losers      = [t for t in closed if t["pnl"] < 0]
+    n_closed    = len(closed)
+    win_rate    = len(winners) / n_closed * 100 if n_closed else 0
+    avg_win     = sum(t["pnl"] for t in winners) / len(winners) if winners else 0
+    avg_loss    = sum(t["pnl"] for t in losers)  / len(losers)  if losers else 0
+    pf_den      = abs(sum(t["pnl"] for t in losers))
+    profit_factor = sum(t["pnl"] for t in winners) / pf_den if pf_den else float("inf")
+    best_trade  = max(closed, key=lambda t: t["pnl_pct"]) if closed else None
+    worst_trade = min(closed, key=lambda t: t["pnl_pct"]) if closed else None
+    _hold_days  = []
+    for _t in closed:
+        try:
+            _hold_days.append((date.fromisoformat(_t["exit_date"]) - date.fromisoformat(_t["entry_date"])).days)
+        except Exception:
+            pass
+    avg_hold = sum(_hold_days) / len(_hold_days) if _hold_days else 0
+
+    # ── Benchmark comparison ──────────────────────────────────────────────────
+    _inception_dt = state.get("inception_date", nav_dates[0] if nav_dates else today_str)
+    _spy = prices["SPY"].dropna() if "SPY" in prices.columns else None
+    _qqq = prices["QQQ"].dropna() if "QQQ" in prices.columns else None
+    if _qqq is None:
+        try:
+            _q = yf.download("QQQ", start=_inception_dt, progress=False, auto_adjust=True)
+            _qqq = _q["Close"].dropna()
+        except Exception:
+            pass
+
+    def _bm_today(s):
+        if s is None or len(s) < 2: return None
+        return float(s.pct_change().iloc[-1]) * 100
+
+    def _bm_inception(s, inception):
+        if s is None: return None
+        sub = s[s.index >= pd.Timestamp(inception)]
+        if len(sub) < 2: return None
+        return (float(sub.iloc[-1]) / float(sub.iloc[0]) - 1) * 100
+
+    spy_today_pct     = _bm_today(_spy)
+    qqq_today_pct     = _bm_today(_qqq)
+    spy_inception_pct = _bm_inception(_spy, _inception_dt)
+    qqq_inception_pct = _bm_inception(_qqq, _inception_dt)
+    alpha_inception   = total_ret - spy_inception_pct if spy_inception_pct is not None else None
+
+    def _pct_cell(v):
+        if v is None: return '<span style="color:#555">—</span>'
+        col = "#00e676" if v >= 0 else "#ff5252"
+        return f'<span style="color:{col};font-weight:700">{v:+.2f}%</span>'
+
+    def _stat_mini(label, val_html, sub=None):
+        sub_html = f'<div style="font-size:10px;color:#444;margin-top:3px">{sub}</div>' if sub else ""
+        return (f'<div style="background:#0d0d0d;border-radius:8px;padding:12px 14px;border:1px solid #1e1e1e">'
+                f'<div style="font-size:11px;color:#555;text-transform:uppercase;letter-spacing:.5px;margin-bottom:4px">{label}</div>'
+                f'<div style="font-size:18px;font-weight:700">{val_html}</div>{sub_html}</div>')
+
+    rpnl_col  = "#00e676" if real_pnl >= 0 else "#ff5252"
+    pf_col    = "#00e676" if profit_factor >= 1 else "#ff5252"
+    pf_str    = f"{profit_factor:.2f}x" if profit_factor != float("inf") else "∞"
+    wr_col    = "#00e676" if win_rate >= 50 else "#ff9800"
+    best_str  = (f'<span class="tk">{best_trade["ticker"]}</span>'
+                 f' <span style="color:#00e676">{best_trade["pnl_pct"]:+.1f}%</span>') if best_trade else "—"
+    worst_str = (f'<span class="tk">{worst_trade["ticker"]}</span>'
+                 f' <span style="color:#ff5252">{worst_trade["pnl_pct"]:+.1f}%</span>') if worst_trade else "—"
+    best_sub  = f'${best_trade["pnl"]:+,.0f} · {best_trade["entry_date"]}' if best_trade else ""
+    worst_sub = f'${worst_trade["pnl"]:+,.0f} · {worst_trade["entry_date"]}' if worst_trade else ""
+    alpha_col = "#00e676" if alpha_inception and alpha_inception > 0 else "#ff5252"
+    alpha_str = f"{alpha_inception:+.2f}%" if alpha_inception is not None else "—"
+
+    analytics_html = f"""
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:10px 0 10px">
+      {_stat_mini("Realized P&amp;L", f'<span style="color:{rpnl_col}">${real_pnl:+,.0f}</span>', f"{n_closed} closed trades")}
+      {_stat_mini("Win Rate", f'<span style="color:{wr_col}">{win_rate:.0f}%</span>', f"{len(winners)}W &nbsp;/&nbsp; {len(losers)}L")}
+      {_stat_mini("Profit Factor", f'<span style="color:{pf_col}">{pf_str}</span>', f"avg win ${avg_win:+,.0f} &nbsp;·&nbsp; avg loss ${avg_loss:+,.0f}")}
+      {_stat_mini("Avg Hold", f'{avg_hold:.1f}d', "per closed trade")}
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:0 0 10px">
+      {_stat_mini("Best Trade", best_str, best_sub)}
+      {_stat_mini("Worst Trade", worst_str, worst_sub)}
+      {_stat_mini("Alpha vs SPY", f'<span style="color:{alpha_col}">{alpha_str}</span>', f"since {inception_fmt}")}
+    </div>
+    <table style="margin-top:4px">
+      <thead><tr>
+        <th style="width:120px"></th>
+        <th>Today</th>
+        <th>Since Inception ({inception_fmt})</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="font-weight:700;color:#ccc">⚡ Portfolio</td>
+          <td>{_pct_cell(day_pct)}</td>
+          <td>{_pct_cell(total_ret)}</td>
+        </tr>
+        <tr>
+          <td style="color:#888">SPY (S&P 500)</td>
+          <td>{_pct_cell(spy_today_pct)}</td>
+          <td>{_pct_cell(spy_inception_pct)}</td>
+        </tr>
+        <tr>
+          <td style="color:#888">QQQ (Nasdaq)</td>
+          <td>{_pct_cell(qqq_today_pct)}</td>
+          <td>{_pct_cell(qqq_inception_pct)}</td>
+        </tr>
+      </tbody>
+    </table>"""
+
     # Signal weight bars for active mode
     weight_bars = ""
     for sig, w in sorted(state["signal_weights"].items(), key=lambda x: x[1], reverse=True):
@@ -1198,6 +1306,11 @@ def build_report(state: dict, prices: pd.DataFrame,
     </div>
   </details>
 
+  <details open data-section="analytics">
+    <summary class="section-toggle"><span class="drag-handle">⠿</span><i class="toggle-arrow">▶</i> Performance Analytics</summary>
+    <div class="card" style="margin:10px 0 16px">{analytics_html}</div>
+  </details>
+
   <details open data-section="scorecard">
     <summary class="section-toggle"><span class="drag-handle">⠿</span><i class="toggle-arrow">▶</i> Strategy Mode Scorecard</summary>
     <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:10px 0 16px">
@@ -1224,7 +1337,9 @@ def build_report(state: dict, prices: pd.DataFrame,
   </details>
 
   <details data-section="closed">
-    <summary class="section-toggle"><span class="drag-handle">⠿</span><i class="toggle-arrow">▶</i> Closed Trades</summary>
+    <summary class="section-toggle"><span class="drag-handle">⠿</span><i class="toggle-arrow">▶</i> Closed Trades
+      <span style="font-size:11px;color:#555;font-weight:400;text-transform:none;letter-spacing:0;margin-left:8px">{n_closed} trades &nbsp;·&nbsp; <span style="color:{wr_col}">{win_rate:.0f}% win</span> &nbsp;·&nbsp; <span style="color:{rpnl_col}">${real_pnl:+,.0f} realized</span></span>
+    </summary>
     <div class="card" style="margin:10px 0 16px">
       <table>
         <thead><tr>
