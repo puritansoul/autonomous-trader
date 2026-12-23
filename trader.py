@@ -1754,4 +1754,18 @@ def run():
 # ── Entry point ───────────────────────────────────────────────────────────────
 
 if __name__ == "__main__":
-    run()
+    import sys
+    if "--report-only" in sys.argv:
+        # Regenerate index.html from current state without running any trades
+        from datetime import date as _date
+        _state = load_state()
+        _today = _date.today().isoformat()
+        _all = list(dict.fromkeys(list(UNIVERSE.keys()) + REGIME_TICKERS))
+        _prices = fetch_prices(_all, period="6mo")
+        _regime, _regime_details = detect_regime(_prices)
+        _thesis = _state["daily_log"][-1].get("thesis", "") if _state.get("daily_log") else ""
+        _html = build_report(_state, _prices, _regime, _regime_details, _thesis, _today)
+        (BASE_DIR / "index.html").write_text(_html)
+        print("index.html regenerated (no trades executed)")
+    else:
+        run()
