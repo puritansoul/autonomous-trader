@@ -1,5 +1,5 @@
 {
-  "capital": 1291.23,
+  "capital": 1550.86,
   "positions": {
     "TKO": {
       "shares": 7,
@@ -9,15 +9,6 @@
       "top_signal": "momentum",
       "entry_mode": "trend_following",
       "thesis": "score +0.797 \u00b7 led by momentum \u00b7 mode trend_following"
-    },
-    "RKT": {
-      "shares": 100,
-      "cost_per_share": 15.2,
-      "cost": 1520.0,
-      "entry_date": "2026-12-16",
-      "top_signal": "momentum",
-      "entry_mode": "defensive",
-      "thesis": "score +0.560 \u00b7 led by momentum \u00b7 mode defensive"
     },
     "OKTA": {
       "shares": 6,
@@ -81,6 +72,15 @@
       "top_signal": "momentum",
       "entry_mode": "trend_following",
       "thesis": "score +0.711 \u00b7 led by momentum \u00b7 mode trend_following"
+    },
+    "AXON": {
+      "shares": 3,
+      "cost_per_share": 426.79,
+      "cost": 1280.37,
+      "entry_date": "2026-12-24",
+      "top_signal": "momentum",
+      "entry_mode": "momentum",
+      "thesis": "score +0.583 \u00b7 led by momentum \u00b7 mode momentum"
     }
   },
   "closed": [
@@ -3037,6 +3037,20 @@
       "reason": "rotation \u2192 COHR (score +0.37)",
       "top_signal": "trend",
       "entry_mode": "mean_reversion"
+    },
+    {
+      "ticker": "RKT",
+      "entry_date": "2026-12-16",
+      "exit_date": "2026-12-24",
+      "entry_price": 15.2,
+      "exit_price": 15.4,
+      "shares": 100,
+      "cost": 1520.0,
+      "pnl": 20.0,
+      "pnl_pct": 1.32,
+      "reason": "rotation \u2192 AXON (score +0.40)",
+      "top_signal": "momentum",
+      "entry_mode": "defensive"
     }
   ],
   "nav_history": {
@@ -3131,7 +3145,8 @@
     "2026-12-18": 10801.68,
     "2026-12-21": 10845.73,
     "2026-12-22": 10856.97,
-    "2026-12-23": 10899.81
+    "2026-12-23": 10899.81,
+    "2026-12-24": 11094.86
   },
   "signal_weights": {
     "momentum": 0.5,
@@ -3232,7 +3247,8 @@
     "2026-12-18": "bull",
     "2026-12-21": "bull",
     "2026-12-22": "bull",
-    "2026-12-23": "bull"
+    "2026-12-23": "bull",
+    "2026-12-24": "bull"
   },
   "daily_log": [
     {
@@ -24524,6 +24540,188 @@
         }
       ],
       "prev_mode": "trend_following"
+    },
+    {
+      "date": "2026-12-24",
+      "thesis": "Regime: BULL\nVIX 14.8 \u00b7 SPY trend mixed \u00b7 risk appetite up\nStrategy mode: momentum \u2014 Chase price strength and volume breakouts\nBacktest (5d): momentum +3.67%  |  mean reversion +2.76%  |  defensive +1.46%  |  trend following +0.33%\nExited 1 position(s): RKT +20 (rotation \u2192 AXON (score +0.40))\nEntered 1 position(s):\n  AXON $426.79 \u00d7 3 shares (score +0.583, led by momentum)\nTop candidates screened: GNRC +0.696, CIBR +0.621, XLC +0.612\nSignal weights: momentum 50% \u00b7 volume 25% \u00b7 trend 15% \u00b7 mean_rev 5% \u00b7 regime_fit 5%",
+      "buys": [
+        {
+          "ticker": "AXON",
+          "price": 426.79,
+          "total": 0.5826,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.244,
+            "trend": 1.0,
+            "mean_rev": -0.427,
+            "regime_fit": 0.3
+          },
+          "ret20": 28.42,
+          "ret5": 6.25,
+          "shares": 3,
+          "cost": 1280.37,
+          "top_signal": "momentum"
+        }
+      ],
+      "exits": [
+        {
+          "ticker": "RKT",
+          "entry_date": "2026-12-16",
+          "exit_date": "2026-12-24",
+          "entry_price": 15.2,
+          "exit_price": 15.4,
+          "shares": 100,
+          "cost": 1520.0,
+          "pnl": 20.0,
+          "pnl_pct": 1.32,
+          "reason": "rotation \u2192 AXON (score +0.40)",
+          "top_signal": "momentum",
+          "entry_mode": "defensive"
+        }
+      ],
+      "scores_top": [
+        {
+          "ticker": "GNRC",
+          "price": 239.5500030517578,
+          "total": 0.6963,
+          "scores": {
+            "momentum": 1.0,
+            "volume": 0.148,
+            "trend": 1.0,
+            "mean_rev": -0.115,
+            "regime_fit": 0.3
+          },
+          "ret20": 17.43,
+          "ret5": 5.26
+        },
+        {
+          "ticker": "CIBR",
+          "price": 119.19999694824219,
+          "total": 0.6212,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.267,
+            "trend": 1.0,
+            "mean_rev": -0.24,
+            "regime_fit": 1.0
+          },
+          "ret20": 25.77,
+          "ret5": 6.81
+        },
+        {
+          "ticker": "XLC",
+          "price": 118.02999877929688,
+          "total": 0.6117,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.253,
+            "trend": 1.0,
+            "mean_rev": -0.499,
+            "regime_fit": 1.0
+          },
+          "ret20": 12.37,
+          "ret5": 6.56
+        },
+        {
+          "ticker": "MRNA",
+          "price": 250.86000061035156,
+          "total": 0.5889,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.31,
+            "trend": 1.0,
+            "mean_rev": 0.03,
+            "regime_fit": 0.3
+          },
+          "ret20": 13.59,
+          "ret5": 3.64
+        },
+        {
+          "ticker": "AXON",
+          "price": 440.5299987792969,
+          "total": 0.5826,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.244,
+            "trend": 1.0,
+            "mean_rev": -0.427,
+            "regime_fit": 0.3
+          },
+          "ret20": 28.42,
+          "ret5": 6.25
+        },
+        {
+          "ticker": "MPWR",
+          "price": 1435.27001953125,
+          "total": 0.5813,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.309,
+            "trend": 1.0,
+            "mean_rev": -0.128,
+            "regime_fit": 0.3
+          },
+          "ret20": 20.14,
+          "ret5": -6.8
+        },
+        {
+          "ticker": "COHR",
+          "price": 257.3999938964844,
+          "total": 0.5812,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.318,
+            "trend": 1.0,
+            "mean_rev": -0.087,
+            "regime_fit": 0.3
+          },
+          "ret20": 31.2,
+          "ret5": -10.43
+        },
+        {
+          "ticker": "WDC",
+          "price": 359.7699890136719,
+          "total": 0.5802,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.291,
+            "trend": 1.0,
+            "mean_rev": -0.239,
+            "regime_fit": 0.3
+          },
+          "ret20": 32.12,
+          "ret5": -5.33
+        },
+        {
+          "ticker": "CRWD",
+          "price": 259.6400146484375,
+          "total": 0.5798,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.356,
+            "trend": 1.0,
+            "mean_rev": 0.076,
+            "regime_fit": 0.3
+          },
+          "ret20": 24.05,
+          "ret5": 7.69
+        },
+        {
+          "ticker": "NUE",
+          "price": 275.760009765625,
+          "total": 0.579,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.34,
+            "trend": 1.0,
+            "mean_rev": -0.021,
+            "regime_fit": 0.3
+          },
+          "ret20": 11.04,
+          "ret5": 8.68
+        }
+      ],
+      "prev_mode": "momentum"
     }
   ],
   "inception_date": "2026-08-11",
@@ -24620,7 +24818,8 @@
     "2026-12-18": "mean_reversion",
     "2026-12-21": "defensive",
     "2026-12-22": "trend_following",
-    "2026-12-23": "momentum"
+    "2026-12-23": "momentum",
+    "2026-12-24": "momentum"
   },
   "mode_pnl": {
     "momentum": [
@@ -24690,7 +24889,6 @@
       2.32
     ],
     "defensive": [
-      -9.18,
       -9.27,
       -0.51,
       -1.46,
@@ -24709,159 +24907,160 @@
       -0.94,
       -4.72,
       1.78,
-      -0.12
+      -0.12,
+      1.32
     ]
   },
   "last_backtest": [
     {
       "mode": "momentum",
-      "avg_return": 11.834,
+      "avg_return": 3.67,
       "picks": [
+        "MRNA",
+        "SKYD",
+        "CIBR",
         "JBL",
-        "IBM",
-        "BIIB",
-        "APP",
-        "CIBR"
+        "CSCO"
       ],
       "raw": [
         {
-          "ticker": "JBL",
-          "return": 26.37,
-          "score": 0.8165
+          "ticker": "MRNA",
+          "return": 3.64,
+          "score": 0.9093
         },
         {
-          "ticker": "IBM",
-          "return": 5.23,
-          "score": 0.707
-        },
-        {
-          "ticker": "BIIB",
-          "return": 2.24,
-          "score": 0.6963
-        },
-        {
-          "ticker": "APP",
-          "return": 14.77,
-          "score": 0.6821
+          "ticker": "SKYD",
+          "return": 3.79,
+          "score": 0.7271
         },
         {
           "ticker": "CIBR",
-          "return": 10.56,
-          "score": 0.6778
+          "return": 6.81,
+          "score": 0.724
+        },
+        {
+          "ticker": "JBL",
+          "return": -2.29,
+          "score": 0.7224
+        },
+        {
+          "ticker": "CSCO",
+          "return": 6.4,
+          "score": 0.7204
+        }
+      ]
+    },
+    {
+      "mode": "mean_reversion",
+      "avg_return": 2.758,
+      "picks": [
+        "LEN",
+        "EG",
+        "OTIS",
+        "GILD",
+        "WMT"
+      ],
+      "raw": [
+        {
+          "ticker": "LEN",
+          "return": -4.43,
+          "score": 0.4459
+        },
+        {
+          "ticker": "EG",
+          "return": 4.29,
+          "score": 0.4033
+        },
+        {
+          "ticker": "OTIS",
+          "return": 4.44,
+          "score": 0.3949
+        },
+        {
+          "ticker": "GILD",
+          "return": 5.67,
+          "score": 0.3844
+        },
+        {
+          "ticker": "WMT",
+          "return": 3.82,
+          "score": 0.3839
         }
       ]
     },
     {
       "mode": "defensive",
-      "avg_return": 5.56,
+      "avg_return": 1.458,
       "picks": [
-        "CIBR",
         "XBI",
+        "CIBR",
         "INDA",
         "XLC",
         "ARKG"
       ],
       "raw": [
         {
-          "ticker": "CIBR",
-          "return": 10.56,
-          "score": 0.8115
+          "ticker": "XBI",
+          "return": -2.11,
+          "score": 0.8294
         },
         {
-          "ticker": "XBI",
-          "return": 1.2,
-          "score": 0.7999
+          "ticker": "CIBR",
+          "return": 6.81,
+          "score": 0.8204
         },
         {
           "ticker": "INDA",
-          "return": -2.12,
-          "score": 0.7635
+          "return": -2.02,
+          "score": 0.7886
         },
         {
           "ticker": "XLC",
-          "return": 8.25,
-          "score": 0.7551
+          "return": 6.56,
+          "score": 0.7782
         },
         {
           "ticker": "ARKG",
-          "return": 9.91,
-          "score": 0.6757
+          "return": -1.95,
+          "score": 0.73
         }
       ]
     },
     {
       "mode": "trend_following",
-      "avg_return": 3.768,
+      "avg_return": 0.33,
       "picks": [
         "CIBR",
-        "IBM",
+        "MRNA",
         "XBI",
-        "BIIB",
-        "RKT"
+        "IBB",
+        "MPWR"
       ],
       "raw": [
         {
           "ticker": "CIBR",
-          "return": 10.56,
-          "score": 0.8298
+          "return": 6.81,
+          "score": 0.8481
         },
         {
-          "ticker": "IBM",
-          "return": 5.23,
-          "score": 0.7531
+          "ticker": "MRNA",
+          "return": 3.64,
+          "score": 0.8393
         },
         {
           "ticker": "XBI",
-          "return": 1.2,
-          "score": 0.7492
+          "return": -2.11,
+          "score": 0.8199
         },
         {
-          "ticker": "BIIB",
-          "return": 2.24,
-          "score": 0.746
+          "ticker": "IBB",
+          "return": 0.11,
+          "score": 0.7616
         },
         {
-          "ticker": "RKT",
-          "return": -0.39,
-          "score": 0.7419
-        }
-      ]
-    },
-    {
-      "mode": "mean_reversion",
-      "avg_return": 1.378,
-      "picks": [
-        "LYB",
-        "EVRG",
-        "GIS",
-        "ERIE",
-        "AMP"
-      ],
-      "raw": [
-        {
-          "ticker": "LYB",
-          "return": 1.12,
-          "score": 0.4621
-        },
-        {
-          "ticker": "EVRG",
-          "return": 3.69,
-          "score": 0.4423
-        },
-        {
-          "ticker": "GIS",
-          "return": -1.61,
-          "score": 0.4292
-        },
-        {
-          "ticker": "ERIE",
-          "return": -1.31,
-          "score": 0.3978
-        },
-        {
-          "ticker": "AMP",
-          "return": 5.0,
-          "score": 0.3971
+          "ticker": "MPWR",
+          "return": -6.8,
+          "score": 0.7549
         }
       ]
     }
