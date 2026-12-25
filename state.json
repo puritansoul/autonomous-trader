@@ -1,5 +1,5 @@
 {
-  "capital": 1550.86,
+  "capital": 115.8,
   "positions": {
     "TKO": {
       "shares": 7,
@@ -81,6 +81,15 @@
       "top_signal": "momentum",
       "entry_mode": "momentum",
       "thesis": "score +0.583 \u00b7 led by momentum \u00b7 mode momentum"
+    },
+    "FOX": {
+      "shares": 22,
+      "cost_per_share": 65.23,
+      "cost": 1435.06,
+      "entry_date": "2026-12-25",
+      "top_signal": "momentum",
+      "entry_mode": "momentum",
+      "thesis": "score +0.595 \u00b7 led by momentum \u00b7 mode momentum"
     }
   },
   "closed": [
@@ -3146,7 +3155,8 @@
     "2026-12-21": 10845.73,
     "2026-12-22": 10856.97,
     "2026-12-23": 10899.81,
-    "2026-12-24": 11094.86
+    "2026-12-24": 11094.86,
+    "2026-12-25": 11115.54
   },
   "signal_weights": {
     "momentum": 0.5,
@@ -3248,7 +3258,8 @@
     "2026-12-21": "bull",
     "2026-12-22": "bull",
     "2026-12-23": "bull",
-    "2026-12-24": "bull"
+    "2026-12-24": "bull",
+    "2026-12-25": "bull"
   },
   "daily_log": [
     {
@@ -24722,6 +24733,173 @@
         }
       ],
       "prev_mode": "momentum"
+    },
+    {
+      "date": "2026-12-25",
+      "thesis": "Regime: BULL\nVIX 14.8 \u00b7 SPY trend mixed \u00b7 risk appetite up\nStrategy mode: momentum \u2014 Chase price strength and volume breakouts\nBacktest (5d): momentum +3.67%  |  mean reversion +2.76%  |  defensive +1.46%  |  trend following +0.33%\nEntered 1 position(s):\n  FOX $65.23 \u00d7 22 shares (score +0.595, led by momentum)\nTop candidates screened: GNRC +0.705, CIBR +0.621, XLC +0.613\nSignal weights: momentum 50% \u00b7 volume 25% \u00b7 trend 15% \u00b7 mean_rev 5% \u00b7 regime_fit 5%",
+      "buys": [
+        {
+          "ticker": "FOX",
+          "price": 65.23,
+          "total": 0.5945,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.194,
+            "trend": 1.0,
+            "mean_rev": -0.439,
+            "regime_fit": 0.3
+          },
+          "ret20": 14.11,
+          "ret5": 8.56,
+          "shares": 22,
+          "cost": 1435.06,
+          "top_signal": "momentum"
+        }
+      ],
+      "exits": [],
+      "scores_top": [
+        {
+          "ticker": "GNRC",
+          "price": 239.5500030517578,
+          "total": 0.7046,
+          "scores": {
+            "momentum": 1.0,
+            "volume": 0.182,
+            "trend": 1.0,
+            "mean_rev": -0.115,
+            "regime_fit": 0.3
+          },
+          "ret20": 17.43,
+          "ret5": 5.26
+        },
+        {
+          "ticker": "CIBR",
+          "price": 119.19999694824219,
+          "total": 0.6214,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.266,
+            "trend": 1.0,
+            "mean_rev": -0.24,
+            "regime_fit": 1.0
+          },
+          "ret20": 25.77,
+          "ret5": 6.81
+        },
+        {
+          "ticker": "XLC",
+          "price": 118.02999877929688,
+          "total": 0.6127,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.25,
+            "trend": 1.0,
+            "mean_rev": -0.499,
+            "regime_fit": 1.0
+          },
+          "ret20": 12.37,
+          "ret5": 6.56
+        },
+        {
+          "ticker": "FOX",
+          "price": 66.16999816894531,
+          "total": 0.5945,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.194,
+            "trend": 1.0,
+            "mean_rev": -0.439,
+            "regime_fit": 0.3
+          },
+          "ret20": 14.11,
+          "ret5": 8.56
+        },
+        {
+          "ticker": "MRNA",
+          "price": 250.86000061035156,
+          "total": 0.5891,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.31,
+            "trend": 1.0,
+            "mean_rev": 0.03,
+            "regime_fit": 0.3
+          },
+          "ret20": 13.59,
+          "ret5": 3.64
+        },
+        {
+          "ticker": "MPWR",
+          "price": 1435.27001953125,
+          "total": 0.5856,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.292,
+            "trend": 1.0,
+            "mean_rev": -0.128,
+            "regime_fit": 0.3
+          },
+          "ret20": 20.14,
+          "ret5": -6.8
+        },
+        {
+          "ticker": "AXON",
+          "price": 440.5299987792969,
+          "total": 0.5826,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.244,
+            "trend": 1.0,
+            "mean_rev": -0.427,
+            "regime_fit": 0.3
+          },
+          "ret20": 28.42,
+          "ret5": 6.25
+        },
+        {
+          "ticker": "COHR",
+          "price": 257.3999938964844,
+          "total": 0.5823,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.314,
+            "trend": 1.0,
+            "mean_rev": -0.087,
+            "regime_fit": 0.3
+          },
+          "ret20": 31.2,
+          "ret5": -10.43
+        },
+        {
+          "ticker": "NUE",
+          "price": 275.760009765625,
+          "total": 0.5811,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.331,
+            "trend": 1.0,
+            "mean_rev": -0.021,
+            "regime_fit": 0.3
+          },
+          "ret20": 11.04,
+          "ret5": 8.68
+        },
+        {
+          "ticker": "WDC",
+          "price": 359.7699890136719,
+          "total": 0.5803,
+          "scores": {
+            "momentum": 1.0,
+            "volume": -0.291,
+            "trend": 1.0,
+            "mean_rev": -0.239,
+            "regime_fit": 0.3
+          },
+          "ret20": 32.12,
+          "ret5": -5.33
+        }
+      ],
+      "prev_mode": "momentum"
     }
   ],
   "inception_date": "2026-08-11",
@@ -24819,7 +24997,8 @@
     "2026-12-21": "defensive",
     "2026-12-22": "trend_following",
     "2026-12-23": "momentum",
-    "2026-12-24": "momentum"
+    "2026-12-24": "momentum",
+    "2026-12-25": "momentum"
   },
   "mode_pnl": {
     "momentum": [
