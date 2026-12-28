@@ -1,5 +1,5 @@
 {
-  "capital": 115.8,
+  "capital": 680.16,
   "positions": {
     "TKO": {
       "shares": 7,
@@ -9,24 +9,6 @@
       "top_signal": "momentum",
       "entry_mode": "trend_following",
       "thesis": "score +0.797 \u00b7 led by momentum \u00b7 mode trend_following"
-    },
-    "OKTA": {
-      "shares": 6,
-      "cost_per_share": 209.76,
-      "cost": 1258.56,
-      "entry_date": "2026-12-16",
-      "top_signal": "momentum",
-      "entry_mode": "defensive",
-      "thesis": "score +0.550 \u00b7 led by momentum \u00b7 mode defensive"
-    },
-    "MRNA": {
-      "shares": 3,
-      "cost_per_share": 261.975,
-      "cost": 785.93,
-      "entry_date": "2026-12-17",
-      "top_signal": "momentum",
-      "entry_mode": "defensive",
-      "thesis": "score +0.589 \u00b7 led by momentum \u00b7 mode defensive"
     },
     "GNRC": {
       "shares": 4,
@@ -82,14 +64,32 @@
       "entry_mode": "momentum",
       "thesis": "score +0.583 \u00b7 led by momentum \u00b7 mode momentum"
     },
-    "FOX": {
-      "shares": 22,
-      "cost_per_share": 65.23,
-      "cost": 1435.06,
-      "entry_date": "2026-12-25",
-      "top_signal": "momentum",
-      "entry_mode": "momentum",
-      "thesis": "score +0.595 \u00b7 led by momentum \u00b7 mode momentum"
+    "STZ": {
+      "shares": 9,
+      "cost_per_share": 133.01,
+      "cost": 1197.09,
+      "entry_date": "2026-12-28",
+      "top_signal": "mean_rev",
+      "entry_mode": "mean_reversion",
+      "thesis": "score +0.349 \u00b7 led by mean_rev \u00b7 mode mean_reversion"
+    },
+    "MAS": {
+      "shares": 13,
+      "cost_per_share": 78.35,
+      "cost": 1018.55,
+      "entry_date": "2026-12-28",
+      "top_signal": "mean_rev",
+      "entry_mode": "mean_reversion",
+      "thesis": "score +0.306 \u00b7 led by mean_rev \u00b7 mode mean_reversion"
+    },
+    "CHD": {
+      "shares": 7,
+      "cost_per_share": 111.15,
+      "cost": 778.05,
+      "entry_date": "2026-12-28",
+      "top_signal": "mean_rev",
+      "entry_mode": "mean_reversion",
+      "thesis": "score +0.248 \u00b7 led by mean_rev \u00b7 mode mean_reversion"
     }
   },
   "closed": [
@@ -3060,6 +3060,48 @@
       "reason": "rotation \u2192 AXON (score +0.40)",
       "top_signal": "momentum",
       "entry_mode": "defensive"
+    },
+    {
+      "ticker": "MRNA",
+      "entry_date": "2026-12-17",
+      "exit_date": "2026-12-28",
+      "entry_price": 261.975,
+      "exit_price": 242.25,
+      "shares": 3,
+      "cost": 785.93,
+      "pnl": -59.18,
+      "pnl_pct": -7.53,
+      "reason": "stop loss (-10.4%)",
+      "top_signal": "momentum",
+      "entry_mode": "defensive"
+    },
+    {
+      "ticker": "FOX",
+      "entry_date": "2026-12-25",
+      "exit_date": "2026-12-28",
+      "entry_price": 65.23,
+      "exit_price": 65.93,
+      "shares": 22,
+      "cost": 1435.06,
+      "pnl": 15.4,
+      "pnl_pct": 1.07,
+      "reason": "rotation \u2192 STZ (score +0.38)",
+      "top_signal": "momentum",
+      "entry_mode": "momentum"
+    },
+    {
+      "ticker": "OKTA",
+      "entry_date": "2026-12-16",
+      "exit_date": "2026-12-28",
+      "entry_price": 209.76,
+      "exit_price": 230.14,
+      "shares": 6,
+      "cost": 1258.56,
+      "pnl": 122.28,
+      "pnl_pct": 9.72,
+      "reason": "rotation \u2192 MAS (score +0.32)",
+      "top_signal": "momentum",
+      "entry_mode": "defensive"
     }
   ],
   "nav_history": {
@@ -3156,14 +3198,15 @@
     "2026-12-22": 10856.97,
     "2026-12-23": 10899.81,
     "2026-12-24": 11094.86,
-    "2026-12-25": 11115.54
+    "2026-12-25": 11115.54,
+    "2026-12-28": 10983.57
   },
   "signal_weights": {
-    "momentum": 0.5,
-    "volume": 0.25,
-    "trend": 0.15,
-    "mean_rev": 0.05,
-    "regime_fit": 0.05
+    "momentum": 0.05,
+    "volume": 0.15,
+    "trend": 0.1,
+    "mean_rev": 0.55,
+    "regime_fit": 0.15
   },
   "regime_history": {
     "2026-08-11": "bull",
@@ -3259,7 +3302,8 @@
     "2026-12-22": "bull",
     "2026-12-23": "bull",
     "2026-12-24": "bull",
-    "2026-12-25": "bull"
+    "2026-12-25": "bull",
+    "2026-12-28": "bull"
   },
   "daily_log": [
     {
@@ -24900,11 +24944,255 @@
         }
       ],
       "prev_mode": "momentum"
+    },
+    {
+      "date": "2026-12-28",
+      "thesis": "Regime: BULL\nVIX 15.4 \u00b7 SPY trend mixed \u00b7 risk appetite up\nStrategy mode switched: momentum \u2192 mean_reversion (Buy oversold dips in trending markets)\nBacktest (5d): mean reversion +2.86%  |  trend following +1.17%  |  defensive +0.40%  |  momentum -0.57%\nExited 3 position(s): MRNA -59 (stop loss (-10.4%)), FOX +15 (rotation \u2192 STZ (score +0.38)), OKTA +122 (rotation \u2192 MAS (score +0.32))\nEntered 3 position(s):\n  STZ $133.01 \u00d7 9 shares (score +0.349, led by mean_rev)\n  MAS $78.35 \u00d7 13 shares (score +0.306, led by mean_rev)\n  CHD $111.15 \u00d7 7 shares (score +0.248, led by mean_rev)\nTop candidates screened: STZ +0.349, MAS +0.306, CHD +0.248\nSignal weights: mean_rev 55% \u00b7 volume 15% \u00b7 regime_fit 15% \u00b7 trend 10% \u00b7 momentum 5%",
+      "buys": [
+        {
+          "ticker": "STZ",
+          "price": 133.01,
+          "total": 0.3493,
+          "scores": {
+            "momentum": -0.638,
+            "volume": 0.196,
+            "trend": -0.5,
+            "mean_rev": 0.649,
+            "regime_fit": 0.3
+          },
+          "ret20": -7.14,
+          "ret5": -4.12,
+          "shares": 9,
+          "cost": 1197.09,
+          "top_signal": "mean_rev"
+        },
+        {
+          "ticker": "MAS",
+          "price": 78.35,
+          "total": 0.3056,
+          "scores": {
+            "momentum": -0.883,
+            "volume": -0.276,
+            "trend": -0.5,
+            "mean_rev": 0.72,
+            "regime_fit": 0.3
+          },
+          "ret20": -11.61,
+          "ret5": -0.48,
+          "shares": 13,
+          "cost": 1018.55,
+          "top_signal": "mean_rev"
+        },
+        {
+          "ticker": "CHD",
+          "price": 111.15,
+          "total": 0.248,
+          "scores": {
+            "momentum": -0.324,
+            "volume": -0.183,
+            "trend": -0.5,
+            "mean_rev": 0.539,
+            "regime_fit": 0.3
+          },
+          "ret20": -3.72,
+          "ret5": -1.79,
+          "shares": 7,
+          "cost": 778.05,
+          "top_signal": "mean_rev"
+        }
+      ],
+      "exits": [
+        {
+          "ticker": "MRNA",
+          "entry_date": "2026-12-17",
+          "exit_date": "2026-12-28",
+          "entry_price": 261.975,
+          "exit_price": 242.25,
+          "shares": 3,
+          "cost": 785.93,
+          "pnl": -59.18,
+          "pnl_pct": -7.53,
+          "reason": "stop loss (-10.4%)",
+          "top_signal": "momentum",
+          "entry_mode": "defensive"
+        },
+        {
+          "ticker": "FOX",
+          "entry_date": "2026-12-25",
+          "exit_date": "2026-12-28",
+          "entry_price": 65.23,
+          "exit_price": 65.93,
+          "shares": 22,
+          "cost": 1435.06,
+          "pnl": 15.4,
+          "pnl_pct": 1.07,
+          "reason": "rotation \u2192 STZ (score +0.38)",
+          "top_signal": "momentum",
+          "entry_mode": "momentum"
+        },
+        {
+          "ticker": "OKTA",
+          "entry_date": "2026-12-16",
+          "exit_date": "2026-12-28",
+          "entry_price": 209.76,
+          "exit_price": 230.14,
+          "shares": 6,
+          "cost": 1258.56,
+          "pnl": 122.28,
+          "pnl_pct": 9.72,
+          "reason": "rotation \u2192 MAS (score +0.32)",
+          "top_signal": "momentum",
+          "entry_mode": "defensive"
+        }
+      ],
+      "scores_top": [
+        {
+          "ticker": "STZ",
+          "price": 130.9199981689453,
+          "total": 0.3493,
+          "scores": {
+            "momentum": -0.638,
+            "volume": 0.196,
+            "trend": -0.5,
+            "mean_rev": 0.649,
+            "regime_fit": 0.3
+          },
+          "ret20": -7.14,
+          "ret5": -4.12
+        },
+        {
+          "ticker": "MAS",
+          "price": 77.0999984741211,
+          "total": 0.3056,
+          "scores": {
+            "momentum": -0.883,
+            "volume": -0.276,
+            "trend": -0.5,
+            "mean_rev": 0.72,
+            "regime_fit": 0.3
+          },
+          "ret20": -11.61,
+          "ret5": -0.48
+        },
+        {
+          "ticker": "CHD",
+          "price": 108.43000030517578,
+          "total": 0.248,
+          "scores": {
+            "momentum": -0.324,
+            "volume": -0.183,
+            "trend": -0.5,
+            "mean_rev": 0.539,
+            "regime_fit": 0.3
+          },
+          "ret20": -3.72,
+          "ret5": -1.79
+        },
+        {
+          "ticker": "ED",
+          "price": 117.77999877929688,
+          "total": 0.245,
+          "scores": {
+            "momentum": -0.088,
+            "volume": -0.261,
+            "trend": 1.0,
+            "mean_rev": 0.261,
+            "regime_fit": 0.3
+          },
+          "ret20": -2.0,
+          "ret5": 2.45
+        },
+        {
+          "ticker": "GEHC",
+          "price": 80.4000015258789,
+          "total": 0.2425,
+          "scores": {
+            "momentum": -0.294,
+            "volume": -0.19,
+            "trend": 1.0,
+            "mean_rev": 0.256,
+            "regime_fit": 0.3
+          },
+          "ret20": -4.99,
+          "ret5": 3.18
+        },
+        {
+          "ticker": "INDA",
+          "price": 51.7400016784668,
+          "total": 0.2409,
+          "scores": {
+            "momentum": -0.202,
+            "volume": -0.165,
+            "trend": -0.5,
+            "mean_rev": 0.32,
+            "regime_fit": 1.0
+          },
+          "ret20": -1.95,
+          "ret5": -2.23
+        },
+        {
+          "ticker": "CLX",
+          "price": 103.87999725341797,
+          "total": 0.238,
+          "scores": {
+            "momentum": -0.619,
+            "volume": 0.074,
+            "trend": -0.5,
+            "mean_rev": 0.478,
+            "regime_fit": 0.3
+          },
+          "ret20": -6.63,
+          "ret5": -4.85
+        },
+        {
+          "ticker": "SN",
+          "price": 248.52999877929688,
+          "total": 0.2326,
+          "scores": {
+            "momentum": 0.321,
+            "volume": -0.336,
+            "trend": 1.0,
+            "mean_rev": 0.222,
+            "regime_fit": 0.3
+          },
+          "ret20": 4.87,
+          "ret5": -1.77
+        },
+        {
+          "ticker": "DUK",
+          "price": 129.10000610351562,
+          "total": 0.2299,
+          "scores": {
+            "momentum": -0.088,
+            "volume": -0.221,
+            "trend": 1.0,
+            "mean_rev": 0.223,
+            "regime_fit": 0.3
+          },
+          "ret20": -2.13,
+          "ret5": 2.88
+        },
+        {
+          "ticker": "KHC",
+          "price": 24.610000610351562,
+          "total": 0.2265,
+          "scores": {
+            "momentum": -0.302,
+            "volume": -0.242,
+            "trend": 1.0,
+            "mean_rev": 0.242,
+            "regime_fit": 0.3
+          },
+          "ret20": -5.61,
+          "ret5": 4.77
+        }
+      ],
+      "prev_mode": "momentum"
     }
   ],
   "inception_date": "2026-08-11",
   "pending_orders": [],
-  "active_mode": "momentum",
+  "active_mode": "mean_reversion",
   "mode_history": {
     "2026-08-12": "momentum",
     "2026-08-14": "momentum",
@@ -24998,11 +25286,11 @@
     "2026-12-22": "trend_following",
     "2026-12-23": "momentum",
     "2026-12-24": "momentum",
-    "2026-12-25": "momentum"
+    "2026-12-25": "momentum",
+    "2026-12-28": "mean_reversion"
   },
   "mode_pnl": {
     "momentum": [
-      2.45,
       -1.09,
       5.11,
       1.94,
@@ -25021,7 +25309,8 @@
       0.24,
       0.39,
       2.9,
-      -0.66
+      -0.66,
+      1.07
     ],
     "trend_following": [
       5.57,
@@ -25068,8 +25357,6 @@
       2.32
     ],
     "defensive": [
-      -9.27,
-      -0.51,
       -1.46,
       -0.8,
       -3.1,
@@ -25087,159 +25374,161 @@
       -4.72,
       1.78,
       -0.12,
-      1.32
+      1.32,
+      -7.53,
+      9.72
     ]
   },
   "last_backtest": [
     {
-      "mode": "momentum",
-      "avg_return": 3.67,
-      "picks": [
-        "MRNA",
-        "SKYD",
-        "CIBR",
-        "JBL",
-        "CSCO"
-      ],
-      "raw": [
-        {
-          "ticker": "MRNA",
-          "return": 3.64,
-          "score": 0.9093
-        },
-        {
-          "ticker": "SKYD",
-          "return": 3.79,
-          "score": 0.7271
-        },
-        {
-          "ticker": "CIBR",
-          "return": 6.81,
-          "score": 0.724
-        },
-        {
-          "ticker": "JBL",
-          "return": -2.29,
-          "score": 0.7224
-        },
-        {
-          "ticker": "CSCO",
-          "return": 6.4,
-          "score": 0.7204
-        }
-      ]
-    },
-    {
       "mode": "mean_reversion",
-      "avg_return": 2.758,
+      "avg_return": 2.864,
       "picks": [
-        "LEN",
-        "EG",
         "OTIS",
-        "GILD",
-        "WMT"
+        "EG",
+        "MAS",
+        "ACGL",
+        "GL"
       ],
       "raw": [
         {
-          "ticker": "LEN",
-          "return": -4.43,
-          "score": 0.4459
+          "ticker": "OTIS",
+          "return": 3.89,
+          "score": 0.4728
         },
         {
           "ticker": "EG",
-          "return": 4.29,
-          "score": 0.4033
+          "return": 4.13,
+          "score": 0.4561
         },
         {
-          "ticker": "OTIS",
-          "return": 4.44,
-          "score": 0.3949
+          "ticker": "MAS",
+          "return": -0.48,
+          "score": 0.4506
         },
         {
-          "ticker": "GILD",
-          "return": 5.67,
-          "score": 0.3844
+          "ticker": "ACGL",
+          "return": 3.51,
+          "score": 0.4389
         },
         {
-          "ticker": "WMT",
-          "return": 3.82,
-          "score": 0.3839
-        }
-      ]
-    },
-    {
-      "mode": "defensive",
-      "avg_return": 1.458,
-      "picks": [
-        "XBI",
-        "CIBR",
-        "INDA",
-        "XLC",
-        "ARKG"
-      ],
-      "raw": [
-        {
-          "ticker": "XBI",
-          "return": -2.11,
-          "score": 0.8294
-        },
-        {
-          "ticker": "CIBR",
-          "return": 6.81,
-          "score": 0.8204
-        },
-        {
-          "ticker": "INDA",
-          "return": -2.02,
-          "score": 0.7886
-        },
-        {
-          "ticker": "XLC",
-          "return": 6.56,
-          "score": 0.7782
-        },
-        {
-          "ticker": "ARKG",
-          "return": -1.95,
-          "score": 0.73
+          "ticker": "GL",
+          "return": 3.27,
+          "score": 0.4313
         }
       ]
     },
     {
       "mode": "trend_following",
-      "avg_return": 0.33,
+      "avg_return": 1.17,
       "picks": [
         "CIBR",
-        "MRNA",
+        "CCL",
+        "FTNT",
         "XBI",
-        "IBB",
-        "MPWR"
+        "XLC"
       ],
       "raw": [
         {
           "ticker": "CIBR",
-          "return": 6.81,
-          "score": 0.8481
+          "return": 2.29,
+          "score": 0.8469
         },
         {
-          "ticker": "MRNA",
-          "return": 3.64,
-          "score": 0.8393
+          "ticker": "CCL",
+          "return": -4.26,
+          "score": 0.8314
+        },
+        {
+          "ticker": "FTNT",
+          "return": 6.83,
+          "score": 0.8225
         },
         {
           "ticker": "XBI",
-          "return": -2.11,
-          "score": 0.8199
+          "return": -1.98,
+          "score": 0.8218
         },
         {
-          "ticker": "IBB",
-          "return": 0.11,
-          "score": 0.7616
+          "ticker": "XLC",
+          "return": 2.97,
+          "score": 0.8135
+        }
+      ]
+    },
+    {
+      "mode": "defensive",
+      "avg_return": 0.4,
+      "picks": [
+        "XBI",
+        "CIBR",
+        "XLC",
+        "XLY",
+        "INDA"
+      ],
+      "raw": [
+        {
+          "ticker": "XBI",
+          "return": -1.98,
+          "score": 0.8409
         },
         {
-          "ticker": "MPWR",
-          "return": -6.8,
-          "score": 0.7549
+          "ticker": "CIBR",
+          "return": 2.29,
+          "score": 0.8183
+        },
+        {
+          "ticker": "XLC",
+          "return": 2.97,
+          "score": 0.8147
+        },
+        {
+          "ticker": "XLY",
+          "return": 0.95,
+          "score": 0.7938
+        },
+        {
+          "ticker": "INDA",
+          "return": -2.23,
+          "score": 0.7796
+        }
+      ]
+    },
+    {
+      "mode": "momentum",
+      "avg_return": -0.572,
+      "picks": [
+        "CCL",
+        "FTNT",
+        "CSCO",
+        "IBM",
+        "NCLH"
+      ],
+      "raw": [
+        {
+          "ticker": "CCL",
+          "return": -4.26,
+          "score": 0.9014
+        },
+        {
+          "ticker": "FTNT",
+          "return": 6.83,
+          "score": 0.8925
+        },
+        {
+          "ticker": "CSCO",
+          "return": 0.94,
+          "score": 0.8772
+        },
+        {
+          "ticker": "IBM",
+          "return": 1.88,
+          "score": 0.8575
+        },
+        {
+          "ticker": "NCLH",
+          "return": -8.25,
+          "score": 0.8558
         }
       ]
     }
